@@ -1,8 +1,8 @@
 # Project name
 ## Team picture and logo
-| Team | Logo |
-| ------ | ------ |
-| cell | cell |
+| Team | Logo | Logo Partner |
+| ------ | ------ | ------ |
+| cell | cell | cell |
 
 ## Project description
 Here goes the description!
@@ -30,6 +30,7 @@ Here goes the description!
 [Business model canvas](dta_results/business_model_canvas)
 
 ### Documentation
+
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
