@@ -19,6 +19,7 @@ Here goes the description!
 | ------ | ------ |
 | Midsemester presentation | cell |
 | Pitch | cell | 
+| Project slide | cell |
 
 ### Sprint Reviews
 [Sprint Review 1](sprint_reviews/sprint_review_1) <br>
