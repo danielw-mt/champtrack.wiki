@@ -29,3 +29,6 @@ Here goes the description!
 ### DTA Results
 
 ### Documentation
+
+### Useful Stuff
+[Installing FAU certificate](useful_stuff/intalling_certificate)
