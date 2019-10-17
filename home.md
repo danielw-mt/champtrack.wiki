@@ -22,8 +22,8 @@ Here goes the description!
 
 ### Sprint Reviews
 [Sprint Review 1](sprint_reviews/sprint_review_1) <br>
-[Sprint Review 2](sprint_reviews/sprint_review_1) <br>
-[Sprint Review 3](sprint_reviews/sprint_review_1) <br>
+[Sprint Review 2](sprint_reviews/sprint_review_2) <br>
+[Sprint Review 3](sprint_reviews/sprint_review_3) <br>
 
 ### DTA Results
 
