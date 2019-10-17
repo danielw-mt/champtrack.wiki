@@ -27,6 +27,7 @@ Here goes the description!
 [Sprint Review 3](sprint_reviews/sprint_review_3) <br>
 
 ### DTA Results
+[Business model canvas](dta_results/business_model_canvas)
 
 ### Documentation
 
