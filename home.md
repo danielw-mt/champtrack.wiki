@@ -9,9 +9,9 @@ Here goes the description!
 
 ## Team info
 | First name | Last name |  ECTS splitting  |  FAU ID  | email | Team role |
-| ------ | ------ | ------ | ------ | ------ |
-| cell | cell | cell | cell | cell |
-| cell | cell |  cell | cell | cell |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| cell | cell | cell | cell | cell | cell |
+| cell | cell |  cell | cell | cell | cell |
 
 ## Project content
 ### Presentations
