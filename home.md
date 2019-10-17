@@ -30,7 +30,7 @@ Here goes the description!
 [Business model canvas](dta_results/business_model_canvas)
 
 ### Documentation
-
+[Literature research](documentation/literature_research)
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
