@@ -10,7 +10,7 @@ Here goes the description!
 ## Team info
 | First name | Last name |  ECTS splitting*  |  FAU ID  | email | Team role |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| cell | cell | cell | cell | cell | cell |
+| Daniel | Wagner | 10 ECTS M6 | me72ruxu | dan.wagner@fau.de | Scrumboard master |
 | cell | cell |  cell | cell | cell | cell |
 
 IMPORTANT: available ECTS-Splitting (*put the right code here):
