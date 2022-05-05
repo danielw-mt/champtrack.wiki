@@ -14,7 +14,7 @@ Here goes the description!
 | Clara | Zaus | 0 | el80eqax | clara.zaus@fau.de | Communication master |
 | Annika | Mücke | 4 | si18pefu | annika.muecke@fau.de | Git master |
 | Victoria | Müller | 1 | bi92banu | victoria.m.mueller@fau.de | Organisation master |
-| Janina | Krüger |  4 | yl56yxuc | janina.krueger93@gmail.com | Wiki master |
+| Janina | Krüger |  4 | yl56yxuc | janina.krueger@fau.de | Wiki master |
 | cell | cell |  cell | cell | cell | cell |
 
 IMPORTANT: available ECTS-Splitting (*put the right code here):
