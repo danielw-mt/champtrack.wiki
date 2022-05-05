@@ -11,6 +11,7 @@ Here goes the description!
 | First name | Last name |  ECTS splitting*  |  FAU ID  | email | Team role |
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | Daniel | Wagner | 0 | me72ruxu | dan.wagner@fau.de | Scrumboard master |
+| Clara | Zaus | 0 | el80eqax | clara.zaus@fau.de | Communication master |
 | cell | cell |  cell | cell | cell | cell |
 
 IMPORTANT: available ECTS-Splitting (*put the right code here):
