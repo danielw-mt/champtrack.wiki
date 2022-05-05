@@ -13,6 +13,7 @@ Here goes the description!
 | Daniel | Wagner | 0 | me72ruxu | dan.wagner@fau.de | Scrumboard master |
 | Clara | Zaus | 0 | el80eqax | clara.zaus@fau.de | Communication master |
 | Annika | Mücke | 4 | si18pefu | annika.muecke@fau.de | Git master |
+| Victoria | Müller | 1 | bi92banu | victoria.m.mueller@fau.de | Organisation master |
 | cell | cell |  cell | cell | cell | cell |
 
 IMPORTANT: available ECTS-Splitting (*put the right code here):
