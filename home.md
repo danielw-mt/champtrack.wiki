@@ -53,5 +53,8 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 ### Documentation
 [Literature research](documentation/literature_research)
 
+### Organization
+[Literature research](organization/05.05. Ideation)
+
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
