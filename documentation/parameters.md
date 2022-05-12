@@ -1,3 +1,5 @@
+Issue #24
+
 |Parameter |Angriff / Abwehr  | Gewichtung|
 --- | --- | ---|
 |Tore Position|Angriff|5|
