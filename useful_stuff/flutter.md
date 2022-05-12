@@ -1,7 +1,7 @@
-#IDE
+# IDE
 *Android Studio*, other IDEs like VSCode are possible
 
-#Flutter
+# Flutter
 
 [Flutter Doku](https://docs.flutter.dev/get-started/install)
 Point 1-4 (Installation, Writing first simple App)
