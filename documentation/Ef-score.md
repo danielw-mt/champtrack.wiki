@@ -1,3 +1,5 @@
+Issue #24
+
 Diese Seite formuliert den Ef-Score in Worten aus, wie er im file "statistik_U19_21_22.numbers" ab Zeile 37 genutzt wird.
 
 
