@@ -1,0 +1,12 @@
+# App Architecture
+Following this guide: https://medium.com/flutter-community/flutter-scalable-folder-files-structure-8f860faafebd
+
+main.dart
+- screens *main dart file of each screen referencing widgets*
+- data *database and firebase functionality*
+- utils *services, helper methods, ui helpers*
+- widgets *custom widgets like buttons and similar. These elements can be referenced inside the screen files*
+
+
+# State Managment
+We rely on a simple state management approach using the [getX package](https://pub.dev/packages/get). This package is also used for route managment (switching between screens). 
