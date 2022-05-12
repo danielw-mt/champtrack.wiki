@@ -19,4 +19,3 @@ Persistent Storage| Firebase | Async Storage ; SQLite ; Firebase ((Google) Cloud
 
 Entscheidung für Flutter aufgrund von guter Performance, umfangreichen Libraries und vorhandenen Kompetenzen im Team.
 
-## Backend (Issue #23)
