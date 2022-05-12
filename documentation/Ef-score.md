@@ -22,7 +22,7 @@ Ef-Score
 \+ (Foul mit 7m folge * 7)  
 \+ (Zeitstrafen * 8)))  
 
-\+ (Tore Position +  Tore in 9m + Tore außerhalb 9m + Tore in letzten 5min + Assists + 1vs1 mit 7m + Block ohne Ballgewinn + Block mit Steal + 2min ziehen + Fehlwurf Pos. + Fehlwurf in 9m + Fehlwurf außerhalb 9m + Fehlwurf in letzten 5min + TRFs + Foul mit 7m folge + Zeitstrafen)
+\/ (Tore Position +  Tore in 9m + Tore außerhalb 9m + Tore in letzten 5min + Assists + 1vs1 mit 7m + Block ohne Ballgewinn + Block mit Steal + 2min ziehen + Fehlwurf Pos. + Fehlwurf in 9m + Fehlwurf außerhalb 9m + Fehlwurf in letzten 5min + TRFs + Foul mit 7m folge + Zeitstrafen)
 
 
 Die Unterteilung in Blöcke ist ausschließlich zur besseren Lesbarkeit.
