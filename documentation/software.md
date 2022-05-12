@@ -1,8 +1,10 @@
-## Back-end
+## Back-end (adressing issue #23)
 ### **3 main parts**
 - **Middleware:** connection from front-end to back-end
 - **Database:** indicates UI for data penetration and memory persistence
 - **Server:** offers resource-sharing content, web services, databases, file storage (Cloud?)
+- as we only require a backend for storing our database in the cloud (and thus making it accessible simultaneously from several devices in the future), setting up our own infrastructure would be a complete overkill for the first prototype
+- therefore, we decided to rely on a third party provider for our backend
 
 ### Services: COST!
 | | Firebase| Back4App | AWS (Amplify) |
