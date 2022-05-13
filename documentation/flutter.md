@@ -10,3 +10,5 @@ main.dart
 
 # State Managment
 We rely on a simple state management approach using the [getX package](https://pub.dev/packages/get). This package is also used for route managment (switching between screens). 
+
+For each screen there is a controller in the controllers folder. It serves for storing all the state variables. When a parent is observing using Obx all the children have access to a controller. 
