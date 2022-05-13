@@ -1,3 +1,8 @@
+# Installation
+See https://docs.flutter.dev/get-started/install
+
+The dependencies from the pubspec.yaml file need to be installed using flutter pug get in the root folder of the app directory.
+
 # App Architecture
 Following this guide: https://medium.com/flutter-community/flutter-scalable-folder-files-structure-8f860faafebd
 
