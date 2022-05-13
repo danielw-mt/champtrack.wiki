@@ -3,7 +3,8 @@ madlabhandball@gmail.com
 
 Google Account is used for Firebase Database.
 We use Firestore as this shall provide also local storage.
-Do use firebase in our Flutter project you need to install the plugin with *flutter pub add cloud_firestore*.
+
+To use firebase in our Flutter project you need to install the plugin with *flutter pub add cloud_firestore* or just push *pub get* in your IDE.
 
 **Set up: followed https://firebase.google.com/docs/firestore/quickstart?authuser=1:**
 ## Set Up Cloud Firestore DB
