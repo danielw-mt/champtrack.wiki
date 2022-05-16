@@ -5,7 +5,8 @@ The dependencies from the pubspec.yaml file need to be installed using flutter p
 
 If you are running on Android you need to add some settings in the build.gradle file inside android/app:
 
-`defaultConfig {
+`
+defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId "mad.tf.fau.de.handball_performance_tracker"
         minSdkVersion 20
@@ -13,7 +14,8 @@ If you are running on Android you need to add some settings in the build.gradle 
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
         multiDexEnabled true
-    }`
+    }
+`
 
 # App Architecture
 Following this guide: https://medium.com/flutter-community/flutter-scalable-folder-files-structure-8f860faafebd
