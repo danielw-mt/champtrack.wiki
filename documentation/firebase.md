@@ -8,8 +8,9 @@ To use firebase in our Flutter project you need to install the plugin with *flut
 Find the project in the Firebase Dashboard: https://console.firebase.google.com/u/1/.
 
 # Set up (needed to do once)
-followed https://firebase.google.com/docs/firestore/quickstart?authuser=1:
+
 ## Set Up Cloud Firestore DB
+followed https://firebase.google.com/docs/firestore/quickstart?authuser=1:  
 The project is called *Handball Performance Tracker*.
 We used "Testmodus" as Security mode and europe-central as storage place for the Firestore Database.
 
