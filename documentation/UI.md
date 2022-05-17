@@ -1,4 +1,4 @@
-**First thoughts**
+### Brainstorming
 
 | Angriff vs. Abwehr | Gestensteuerung | Tab auf button | Beides gleichzeitig |  |
 | --- | --- | --- | --- | --- |
