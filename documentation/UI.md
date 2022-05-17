@@ -1,6 +1,6 @@
 | Angriff vs. Abwehr | Gestensteuerung | Tab auf button | Beides gleichzeitig |  |
 | --- | --- | --- | --- | --- |
-| Spieler vs. Aktionen |-| Ort → Aktion → Spieler | Spieler → Aktion → Ort | Aktion → Spieler → Ort | Aktion → Ort → Spieler |
+| Spieler vs. Aktionen | Ort → Aktion → Spieler | Spieler → Aktion → Ort | Aktion → Spieler → Ort | Aktion → Ort → Spieler |
 | Aktionen | Pop up aller Aktionen | Assist gemeinsam mit Schützen auswählen | pop up mit kreisförmiger Anordnung |  |
 | Spieler | Pop up der aktuellen Spieler | alle Spieler anzeigen; aktive hervorheben  | konstant sichtbar z.B. Leiste | Spieler auf Position und mit Stats |
 | Auswechslung | button → pop-up → ohne position | position mit eingeben |  |  |
