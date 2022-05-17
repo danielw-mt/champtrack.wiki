@@ -1,3 +1,10 @@
+### Tool
+[**Figma**](https://www.figma.com/)
+- easy to use
+- pricing: free project
+- can test screens directly on the iPad
+- collaborative -  up to 3 people can work on 1 project (free version)
+
 ### Brainstorming
 
 
