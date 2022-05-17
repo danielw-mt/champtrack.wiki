@@ -1,6 +1,8 @@
 ### Brainstorming
 
 
+|| | | |  |
+| --- | --- | --- | --- | --- |
 | Angriff vs. Abwehr | Gestensteuerung | Tab auf button | Beides gleichzeitig |  |
 | Spieler vs. Aktionen | Ort → Aktion → Spieler | Spieler → Aktion → Ort | Aktion → Spieler → Ort | Aktion → Ort → Spieler |
 | Aktionen | Pop up aller Aktionen | Assist gemeinsam mit Schützen auswählen | pop up mit kreisförmiger Anordnung |  |
