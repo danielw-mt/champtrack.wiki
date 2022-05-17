@@ -18,25 +18,23 @@
 | Zeitstrafen | andere Gewichtung bei Unterzahl? Prio low  | über Bericht aus Internet syncen für Gegner?! → für performance über Saison |  |  |
 | Menü | Spiel/ Mannschaft/ Saison anlegen |  |  |  |
 
-Spieler vs Aktion
-
+**Spieler vs Aktion**
 - Vergessen
 - Bedienbarkeit
 
-Screens:
-
+**Screens**
 - Spieleingabe
 - Hauptmenü
 - Statistik
 - Spiel anlegen
 - (Training)
 
-kritische Zeit:
+**kritische Zeit**
+- sind die letzten 5 min
+- gibt es in jedem Spiel eine kritische Phase?
+- mit Logging verbinden?
 
-- sind die letzten
-
-Export:
-
+**Export**
 - Zeit: Halbzeit, Auszeit, kritische Phase
 - Score
 - 2 min (aber nur ob Heim oder Gast)
