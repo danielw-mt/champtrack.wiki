@@ -12,7 +12,7 @@ followed https://firebase.google.com/docs/firestore/quickstart?authuser=1:
 ## Set Up Cloud Firestore DB
 The project is called *Handball Performance Tracker*.
 We used "Testmodus" as Security mode and europe-central as storage place for the Firestore Database.
-Find the project in the Firebase Dashboard: https://console.firebase.google.com/u/1/.
+
 ## Add Firestore project to our flutter project 
 followed https://firebase.google.com/docs/flutter/setup?authuser=1&platform=ios:  
 Used Commands:  
