@@ -2,7 +2,7 @@ Google Account with Janina's phonenumber:
 madlabhandball@gmail.com
 
 Google Account is used for Firebase Database.
-We use Firestore as this shall provide also local storage.
+We use Firestore service from Firebase as this shall provide also local storage.
 
 To use firebase in our Flutter project you need to install the plugin with *flutter pub add cloud_firestore* or just push *pub get* in your IDE.
 
