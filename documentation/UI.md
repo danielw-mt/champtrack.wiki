@@ -1,7 +1,7 @@
 ### Tool
 [**Figma**](https://www.figma.com/)
 - easy to use, mobile app
-- pricing: 3 free project
+- pricing: 3 free project (Starter -> NOT private)
 - can test screens directly on the iPad
 - collaborative -  up to 3 people can work on 1 project (free version)
 
