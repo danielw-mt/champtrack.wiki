@@ -6,7 +6,7 @@ We use Firestore service from Firebase as this shall provide also local storage.
 ## Use Firebase in the Flutter project
 To use firebase in our Flutter project you need to install the plugin with *flutter pub add cloud_firestore* or just push *pub get* in your IDE.
 
-# **Set up (needed to do once)
+# Set up (needed to do once)
 followed https://firebase.google.com/docs/firestore/quickstart?authuser=1:**
 ## Set Up Cloud Firestore DB
 The project is called *Handball Performance Tracker*.
