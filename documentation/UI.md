@@ -1,3 +1,5 @@
+**First thoughts**
+
 | Angriff vs. Abwehr | Gestensteuerung | Tab auf button | Beides gleichzeitig |  |
 | --- | --- | --- | --- | --- |
 | Spieler vs. Aktionen | Ort → Aktion → Spieler | Spieler → Aktion → Ort | Aktion → Spieler → Ort | Aktion → Ort → Spieler |
@@ -15,3 +17,30 @@
 | Undo | button → letzte Eingabe wird gelöscht |  |  |  |
 | Zeitstrafen | andere Gewichtung bei Unterzahl? Prio low  | über Bericht aus Internet syncen für Gegner?! → für performance über Saison |  |  |
 | Menü | Spiel/ Mannschaft/ Saison anlegen |  |  |  |
+
+Spieler vs Aktion
+
+- Vergessen
+- Bedienbarkeit
+
+Screens:
+
+- Spieleingabe
+- Hauptmenü
+- Statistik
+- Spiel anlegen
+- (Training)
+
+kritische Zeit:
+
+- sind die letzten
+
+Export:
+
+- Zeit: Halbzeit, Auszeit, kritische Phase
+- Score
+- 2 min (aber nur ob Heim oder Gast)
+- 7 min (geworfen + verworfen)
+- (gelbe Karten)
+
+→ wie können wir von der NuLiga Seite gut Infos exportieren?
