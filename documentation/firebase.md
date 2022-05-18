@@ -69,7 +69,7 @@ Adressing issue #38
 "game_data": {
 	//Document
 	"action_id": {
-		"team_id":id,
+		"club_id":id,
 		"game_id":id,
 		"player_id":id,
 		"type":angriff/abwehr,
@@ -87,7 +87,7 @@ Adressing issue #38
 	"player_a"{
 		"first name":xxx,
 		"last name":xxx
-		"team": team_id
+		"club": club_id
 		"games": [game_id_1, game_id_2, ...]
 		"positions": [position_a, ...]
 	}
@@ -95,9 +95,9 @@ Adressing issue #38
 }
 
 // Collection
-"teams"{
+"clubs"{
 	// Document
-	"team_id"{
+	"club_id"{
 		"name": xxx,
 		"players": [player_id_a, player_id_b, ...]
 	}
@@ -109,7 +109,7 @@ Adressing issue #38
 	// Document
 	"game_id"{
 		"date": date,
-		"team": id,
+		"club": club_id,
 		"start_time": unix timestamp,
 		"stop_time": unix timestamp,
 		"score_home":number,
