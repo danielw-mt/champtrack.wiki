@@ -58,6 +58,7 @@
 ### First Design Choices
 - **Format**: Querformat
 - **Position**: Halbfeld anstatt gesamtes Spielfeld anzeigen
+
 ![image](uploads/dc49925c525f85d918f0a974f9a7a312/image.png)
 - **Reihenfolge Anzeige**: Ort-> Aktion -> Spieler
 - **Anzeige**: Fixierte, zentrale Pop-Ups als Grid (1. Sprint) 
