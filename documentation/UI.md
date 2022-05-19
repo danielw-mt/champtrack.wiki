@@ -58,12 +58,13 @@
 ### First Design Choices
 - **Format**: Querformat
 - **Position**: Halbfeld anstatt gesamtes Spielfeld anzeigen
-
+![image](uploads/dc49925c525f85d918f0a974f9a7a312/image.png)
 - **Reihenfolge Anzeige**: Ort-> Aktion -> Spieler
 - **Anzeige**: Fixierte, zentrale Pop-Ups als Grid (1. Sprint) 
 - **Spieler**: Trikot, Nummer & Name Kombination darstellen 
 ![image](uploads/ed47c608c896c8fa03fbf8e8c41093a9/image.png)
 - **Auswechslung**: Wechsel über Ef-Score Pop-Ups einleiten mit Erweiterungsmöglichkeit für außer Positionspielerwechsel (in dieser Ansicht wird gleichzeitig auch der score der potentiellen Wechselspieler angezeigt)
+![image](uploads/5b6ca0aeb8ace01f60a7c95ecd0955af/image.png)
 - **Undo**: 
      - Reversebutton (1. Sprint)
      - Aktions Feed (2. Sprint)
