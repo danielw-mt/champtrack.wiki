@@ -63,9 +63,11 @@
 - **Reihenfolge Anzeige**: Ort-> Aktion -> Spieler
 - **Anzeige**: Fixierte, zentrale Pop-Ups als Grid (1. Sprint) 
 - **Spieler**: Trikot, Nummer & Name Kombination darstellen 
+
 ![image](uploads/9e4e7e3e358f44b81c791b62fd874337/image.png)
 - **Auswechslung**: Wechsel über Ef-Score Pop-Ups einleiten mit Erweiterungsmöglichkeit für außer Positionspielerwechsel (in dieser Ansicht wird gleichzeitig auch der score der potentiellen Wechselspieler angezeigt)
-![image](uploads/5b6ca0aeb8ace01f60a7c95ecd0955af/image.png)
+
+![image](uploads/b5b58b9ad2846d54f5ff7d101496e6aa/image.png)
 - **Undo**: 
      - Reversebutton (1. Sprint)
      - Aktions Feed (2. Sprint)
