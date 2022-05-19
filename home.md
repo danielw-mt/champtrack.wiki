@@ -5,7 +5,10 @@
 | cell | cell | cell |
 
 ## Project description
-Here goes the description!
+Die Ef-Score (hier später richtigen Namen einfügen) App hat das Ziel, Statistiken für Handball Trainer zu erheben und in Echtzeit wiederzugeben. Sodass der Trainer zu jeder Zeit alle notwendigen Daten zur Unterstützung seiner Entscheidungen zur Verfügung hat.
+Parameter, die für jeden individuell getrackt werden können, sind z. B.: Tor, Assists, Fouls, Zeitstrafen und technische Fehler. Für jede Aktion wird außerdem vermerkt, zu welcher Zeit und wo auf dem Spielfeld sie stattgefunden hat. Das ermöglicht Trainern in der Nachbetrachtung nachzuvollziehen, welche Spieler in welchen Situationen besonders gut agieren und wann ein Spieler möglicherweise besser ausgewechselt werden sollte.
+
+Neben dem Mehrwert während eines Spieles erlaubt es unsere Applikation auch rückblickend Statistiken über Abwehr und Angriff separat zu betrachten. Das ermöglicht dem Trainer von Spieltag zu Spieltag zu evaluieren, ob seine vorgenommen Trainingsanpassungen sich positiv auf die Spielverläufe und Ergebnisse ausgewirkt haben oder ob weitere Anpassungen nötig sind.
 
 ## Team info
 | First name | Last name |  ECTS splitting*  |  FAU ID  | email | Team role |
