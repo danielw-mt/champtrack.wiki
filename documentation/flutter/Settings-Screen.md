@@ -1,1 +1,2 @@
-ssadf
+# Starting and Stopping the game
+The start and stop button create a game in firebase. It is only possible to start a game once 7 players have been selected. The start and stop button also start or stop the ingame timer.
