@@ -59,3 +59,8 @@ With the parameter *bool leftSide* the shown field side can be changed.
 if (x,y) is below this border and with   
 *lowerGradient * x + lowerIntercept > y*   
 if (x,y) is still above the border below.
+
+
+# Swipe between left and right field side (Issue #65)
+To swipe between the painting of left and right field side, the flutter class **PageView** is used. It takes as children the Widgets to swipe between, so in our case CustomField(leftSide: true) and CustomField(leftSide: false) which depicts the field on left and right side respectively.
+It is important to put the PageView or the Widget returning the PageView inside a SizedBox, otherwise there will be a rendering error.
