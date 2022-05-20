@@ -1,1 +1,47 @@
-test
+# Get coordinates of a click on screen (Issue #52)
+The flutter class GestureDetector is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
+
+
+# Handball field to determine action location (Issue #54, Commit)
+To be able to select the location where a palyer performed an action, we decided to show a halffield on the screen.
+To switch between attack and defense, the app user can swich between right and left field view (the swich possibility will be implemented later).
+
+The screen looks like this:
+(left side examples)
+
+
+(right side example)
+
+### *fieldSizeParameter.dart*: For adaption of geometric parameters.
+- **fieldWidth**, **fieldHeight**: dart.ui library is used to get the number of pixels of the device in width and height. Only a fraction of those pixels can be used, so not the whole screen is used for the field. In the example images the whole width but only 80% of the height is taken.
+
+The following parameters should not be hardcoded but taken as a fraction from *fieldWith* and *fieldHeight*.
+- **sixMeterRadiusX**: Radius of the smaller ellipse in horizontal direction.
+- **sixMeterRadiusY**: Radius of the smaller ellipse in vertical direction.
+- **nineMeterRadiusX**: Radius of the bigger ellipse in horizontal direction.
+- **nineMeterRadiusY**: Radius of the bigger ellipse in vertical direction.
+
+The sector borders are simply lines which are desctibed by y=**gradient** * x + **yIntercept**
+- **gradients**: List of gradients of the sector borders.
+- **yIntercepts**: List of y intercepts of the sector borders.
+
+### *widget.dart*: 
+The widget which paints the field and handles the coordinates is called CustomField. The flutter class CustomPaint is used for painting the geometries which carries the GestureDetector as child to get the coordinates. What had to be implemented is the Painter for CustomPaint (*FieldPainter*) and the handling of the coordinates (*SectorCalc*), both can be found in helper.dart.  
+With the parameter *bool leftSide* the shown field side can be changed.
+
+### *helper.dart*:
+- **FieldPainter**: The geometries to be painted are defined in the function *paint*. Therefore, the parameter from fieldSizeParameter.dart are used.
+  - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is *MeterRadiusX * 2, height is *MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
+  - The sector borders (*canvas.drawLine*) are defined by two points, the start and end point of the line.
+  To draw a line you need two points: (x1,y1) and (x2,y2).
+  (x1,y1) is given: x1 is 0 for left side, fieldWidth for right side and y1 is the given y intercept.
+  (x2,y2) needs to be calculated:
+    - for the left side we define x2=fieldWidth and put it into the given line equation (gradient*x2+y_intercept)
+    - for the right side we know gradient_right = -gradient_left and with this we calculate the y intercept.
+     So we also have a line equation and can put x2 into it to get y2.
+
+- **SectorCalc**: Class to calculate if a click was inside or outside a section. It takes x and y coordinates from GestureDetector and has functions which say if a click was inside or outside:
+  - *inSixMeterEllipse()*, *inNineMeterEllipse()*: It is checked if
+   $$\frac{x²}{*MeterRadiusX²}+\frac{y²}{*MeterRadiusY²} <= 1$$
+- 
+  - *inSector()*: Calculates if a point (x,y) is between two sector borders. Goes through each line defined by gradient and y intercept in *fieldSizeParameter.dart* and checks with *gradient * x + yIntercept <= y* if (x,y) is below this border and with *lowerGradient * x + lowerIntercept > y* if (x,y) is still above the border below.
