@@ -54,10 +54,23 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 [Business model canvas](dta_results/business_model_canvas)
 
 ### Documentation
+[Ef Score](documentation/Ef Score)  
+[UI](documentation/UI)  
+[firebase](documentation/firebase)  
+**Flutter**   
+  - [Helper Screen](documentation/flutter/Helper Screen)  
+  - [Main Screen/Field and Coordinates](documentation/flutter/Main Screen/Field and Coordinates)  
+  - [Settings Screen](documentation/flutter/Settings Screen)  
+  - [first_steps](documentation/flutter/first_steps)  
+
 [Literature research](documentation/literature_research)
+[Parameters](documentation/parameters)
+[Software](documentation/software)
 
 ### Organization
-[05.05. Ideation](organization/05.05. Ideation)
+[05.05. Ideation](organization/05.05. Ideation)  
+[11.05. Frontend Meeting](organization/11.05. Frontend Meeting)  
+[12.05. Scrum Meeting](organization/12.05. Scrum Meeting)
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
