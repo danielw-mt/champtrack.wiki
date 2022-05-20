@@ -72,7 +72,7 @@ Adressing issue #38
 		"club_id":id,
 		"game_id":id,
 		"player_id":id,
-		"type":angriff/abwehr,
+		"type":attack/defense,
 		"action_type":id,
 		"position":coordinates/sector,
 		"timestamp":unix time,
