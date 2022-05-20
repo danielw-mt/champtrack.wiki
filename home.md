@@ -63,14 +63,17 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
   - [Settings Screen](documentation/flutter/Settings Screen)  
   - [first_steps](documentation/flutter/first_steps)  
 
-[Literature research](documentation/literature_research)
-[Parameters](documentation/parameters)
-[Software](documentation/software)
+[Literature research](documentation/literature_research)  
+[Parameters](documentation/parameters)  
+[Software](documentation/software)  
 
 ### Organization
 [05.05. Ideation](organization/05.05. Ideation)  
 [11.05. Frontend Meeting](organization/11.05. Frontend Meeting)  
-[12.05. Scrum Meeting](organization/12.05. Scrum Meeting)
+[12.05. Scrum Meeting](organization/12.05. Scrum Meeting)  
+[17.05 Meeting Ef Score](organization/17.05 Meeting Ef Score)  
+[17.05. UI Startschuss Meeting ](organization/17.05. UI Startschuss Meeting )  
+[19.05 Scrum Meeting](organization/19.05 Scrum Meeting)  
 
 ### Useful Stuff
 [Installing FAU certificate](useful_stuff/intalling_certificate)
