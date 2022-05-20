@@ -2,7 +2,7 @@
 The flutter class GestureDetector is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
 
 
-# Handball field to determine action location (Issue #54, Commit)
+# Handball field to determine action location (Issue #54, Commit 34d579fa)
 To be able to select the location where a palyer performed an action, we decided to show a halffield on the screen.
 To switch between attack and defense, the app user can swich between right and left field view (the swich possibility will be implemented later).
 
