@@ -74,7 +74,7 @@ Adressing issue #38
 		"player_id":id,
 		"type":attack/defense,
 		"action_type":id,
-		"position":coordinates/sector,
+		"throw_location":coordinates/sector,
 		"timestamp":unix time,
 		"relative_time": seconds since game start
 	}
