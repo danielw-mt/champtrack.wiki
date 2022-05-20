@@ -31,7 +31,7 @@ With the parameter *bool leftSide* the shown field side can be changed.
 
 ### *helper.dart*:
 - **FieldPainter**: The geometries to be painted are defined in the function *paint*. Therefore, the parameter from fieldSizeParameter.dart are used.
-  - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is *MeterRadiusX * 2, height is *MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
+  - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is ...MeterRadiusX * 2, height is ...MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
   - The sector borders (*canvas.drawLine*) are defined by two points, the start and end point of the line.
   To draw a line you need two points: (x1,y1) and (x2,y2).
   (x1,y1) is given: x1 is 0 for left side, fieldWidth for right side and y1 is the given y intercept.
@@ -41,7 +41,10 @@ With the parameter *bool leftSide* the shown field side can be changed.
      So we also have a line equation and can put x2 into it to get y2.
 
 - **SectorCalc**: Class to calculate if a click was inside or outside a section. It takes x and y coordinates from GestureDetector and has functions which say if a click was inside or outside:
-  - *inSixMeterEllipse()*, *inNineMeterEllipse()*: It is checked if
-   $$\frac{x²}{*MeterRadiusX²}+\frac{y²}{*MeterRadiusY²} <= 1$$
+  - *inSixMeterEllipse()*, *inNineMeterEllipse()*: It is checked if 
+
+    ```math
+    \frac{x²}{...MeterRadiusX²}+\frac{y²}{...MeterRadiusY²} <= 1
+    
 
   - *inSector()*: Calculates if a point (x,y) is between two sector borders. Goes through each line defined by gradient and y intercept in *fieldSizeParameter.dart* and checks with *gradient * x + yIntercept <= y* if (x,y) is below this border and with *lowerGradient * x + lowerIntercept > y* if (x,y) is still above the border below.
