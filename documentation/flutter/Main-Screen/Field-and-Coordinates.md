@@ -43,5 +43,5 @@ With the parameter *bool leftSide* the shown field side can be changed.
 - **SectorCalc**: Class to calculate if a click was inside or outside a section. It takes x and y coordinates from GestureDetector and has functions which say if a click was inside or outside:
   - *inSixMeterEllipse()*, *inNineMeterEllipse()*: It is checked if
    $$\frac{x²}{*MeterRadiusX²}+\frac{y²}{*MeterRadiusY²} <= 1$$
-- 
+
   - *inSector()*: Calculates if a point (x,y) is between two sector borders. Goes through each line defined by gradient and y intercept in *fieldSizeParameter.dart* and checks with *gradient * x + yIntercept <= y* if (x,y) is below this border and with *lowerGradient * x + lowerIntercept > y* if (x,y) is still above the border below.
