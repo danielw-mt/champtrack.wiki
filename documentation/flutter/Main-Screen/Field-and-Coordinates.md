@@ -7,10 +7,17 @@ To be able to select the location where a palyer performed an action, we decided
 To switch between attack and defense, the app user can swich between right and left field view (the swich possibility will be implemented later).
 
 The screen looks like this:
-(left side examples)
+
+![Bildschirmfoto_von_2022-05-20_09-05-15](uploads/8a147bcde225445d38a4d0ce23fdfbc8/Bildschirmfoto_von_2022-05-20_09-05-15.png)
+
+![Bildschirmfoto_von_2022-05-20_09-07-22](uploads/edd18445ad2bf0b5411c8d8ee85f4275/Bildschirmfoto_von_2022-05-20_09-07-22.png)
+
+![Bildschirmfoto_von_2022-05-20_09-10-13](uploads/9f6ebd4dd5c6012d56363434a6a1a1b6/Bildschirmfoto_von_2022-05-20_09-10-13.png)
 
 
-(right side example)
+right side example:
+
+![Bildschirmfoto_von_2022-05-20_08-45-31](uploads/1956dcf40a387f2e68086e5715f43a42/Bildschirmfoto_von_2022-05-20_08-45-31.png)
 
 ### *fieldSizeParameter.dart*: For adaption of geometric parameters.
 - **fieldWidth**, **fieldHeight**: dart.ui library is used to get the number of pixels of the device in width and height. Only a fraction of those pixels can be used, so not the whole screen is used for the field. In the example images the whole width but only 80% of the height is taken.
@@ -33,8 +40,8 @@ With the parameter *bool leftSide* the shown field side can be changed.
 - **FieldPainter**: The geometries to be painted are defined in the function *paint*. Therefore, the parameter from fieldSizeParameter.dart are used.
   - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is ...MeterRadiusX * 2, height is ...MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
   - The sector borders (*canvas.drawLine*) are defined by two points, the start and end point of the line.
-  To draw a line you need two points: (x1,y1) and (x2,y2).
-  (x1,y1) is given: x1 is 0 for left side, fieldWidth for right side and y1 is the given y intercept.
+  To draw a line you need two points: (x1,y1) and (x2,y2).   
+  (x1,y1) is given: x1 is 0 for left side, fieldWidth for right side and y1 is the given y intercept.   
   (x2,y2) needs to be calculated:
     - for the left side we define x2=fieldWidth and put it into the given line equation (gradient*x2+y_intercept)
     - for the right side we know gradient_right = -gradient_left and with this we calculate the y intercept.
@@ -47,4 +54,8 @@ With the parameter *bool leftSide* the shown field side can be changed.
     \frac{x²}{...MeterRadiusX²}+\frac{y²}{...MeterRadiusY²} <= 1
     
 
-  - *inSector()*: Calculates if a point (x,y) is between two sector borders. Goes through each line defined by gradient and y intercept in *fieldSizeParameter.dart* and checks with *gradient * x + yIntercept <= y* if (x,y) is below this border and with *lowerGradient * x + lowerIntercept > y* if (x,y) is still above the border below.
+  - *inSector()*: Calculates if a point (x,y) is between two sector borders. Goes through each line defined by gradient and y intercept in *fieldSizeParameter.dart* and checks with    
+*gradient * x + yIntercept <= y*    
+if (x,y) is below this border and with   
+*lowerGradient * x + lowerIntercept > y*   
+if (x,y) is still above the border below.
