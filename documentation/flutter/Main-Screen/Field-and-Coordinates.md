@@ -1,8 +1,8 @@
 # Get coordinates of a click on screen (Issue #52)
-The flutter class GestureDetector is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
+The flutter class **GestureDetector** is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
 
 
-# Handball field to determine action location (Issue #54, Commit 34d579fa)
+# Handball field to determine action location (Issue #54)
 To be able to select the location where a palyer performed an action, we decided to show a halffield on the screen.
 To switch between attack and defense, the app user can swich between right and left field view (the swich possibility will be implemented later).
 
@@ -32,11 +32,11 @@ The sector borders are simply lines which are desctibed by y=**gradient** * x + 
 - **gradients**: List of gradients of the sector borders.
 - **yIntercepts**: List of y intercepts of the sector borders.
 
-### *widget.dart*: 
+### *main_screen/field.dart*: 
 The widget which paints the field and handles the coordinates is called CustomField. The flutter class CustomPaint is used for painting the geometries which carries the GestureDetector as child to get the coordinates. What had to be implemented is the Painter for CustomPaint (*FieldPainter*) and the handling of the coordinates (*SectorCalc*), both can be found in helper.dart.  
 With the parameter *bool leftSide* the shown field side can be changed.
 
-### *helper.dart*:
+### *main_screen/field_helper.dart*:
 - **FieldPainter**: The geometries to be painted are defined in the function *paint*. Therefore, the parameter from fieldSizeParameter.dart are used.
   - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is ...MeterRadiusX * 2, height is ...MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
   - The sector borders (*canvas.drawLine*) are defined by two points, the start and end point of the line.
