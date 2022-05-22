@@ -1,5 +1,5 @@
 # Get coordinates of a click on screen (Issue #52)
-The flutter class **GestureDetector** is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
+The flutter class [**GestureDetector**](https://api.flutter.dev/flutter/widgets/GestureDetector-class.html) is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
 
 
 # Handball field to determine action location (Issue #54)
@@ -62,5 +62,5 @@ if (x,y) is still above the border below.
 
 
 # Swipe between left and right field side (Issue #65)
-To swipe between the painting of left and right field side, the flutter class **PageView** is used. It takes as children the Widgets to swipe between, so in our case CustomField(leftSide: true) and CustomField(leftSide: false) which depicts the field on left and right side respectively.
+To swipe between the painting of left and right field side, the flutter class [**PageView**](https://api.flutter.dev/flutter/widgets/PageView-class.html) is used. It takes as children the Widgets to swipe between, so in our case CustomField(leftSide: true) and CustomField(leftSide: false) which depicts the field on left and right side respectively.
 It is important to put the PageView or the Widget returning the PageView inside a SizedBox, otherwise there will be a rendering error.
