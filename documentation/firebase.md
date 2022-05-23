@@ -85,8 +85,7 @@ Adressing issue #38
 "players"{
 	// Document
 	"player_a"{
-		"first name":xxx,
-		"last name":xxx
+		"name":xxx,
 		"club": club_id
 		"games": [game_id_1, game_id_2, ...]
 		"positions": [position_a, ...]
