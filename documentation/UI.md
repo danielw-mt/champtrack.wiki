@@ -75,3 +75,7 @@
      - Start/Stop Button (1. Sprint)
      - +/- 1 Sec Korrekturbutton (2. Sprint)
      - Letzten 5min manuell über Button tracken (bessere Lösung steht noch aus)
+
+### Discuss:
+- color palette
+- Assist Exit Button 
