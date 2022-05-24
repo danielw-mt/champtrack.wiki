@@ -68,21 +68,21 @@ Adressing issue #38
 
 ```plaintext
 // Collection
-"game_data": {
+"gameData": {
 	//Document
-        "game_id": {
+        "gameId": {
             // Collection
             "actions": {
                 // Document
-                "action_id": {
-                    "club_id":id,
-                    "game_id":id,
-                    "player_id":id,
+                "actionId": {
+                    "clubId":id,
+                    "gameId":id,
+                    "playerId":id,
                     "type":attack/defense,
-                    "action_type":id,
-                    "throw_location":coordinates/sector,
+                    "actionType":id,
+                    "throwLocation":coordinates/sector,
                     "timestamp":unix time,
-                    "relative_time": seconds since game start
+                    "relativeTime": seconds since game start
                 }  
                 ...    
             }
@@ -94,10 +94,10 @@ Adressing issue #38
 // Collection
 "players"{
 	// Document
-	"player_a"{
+	"playerId"{
 		"name":xxx,
-		"club": club_id
-		"games": [game_id_1, game_id_2, ...]
+		"club": clubId
+		"games": [gameId_1, gameId_2, ...]
 		"positions": [position_a, ...]
 	}
 	...
@@ -106,9 +106,9 @@ Adressing issue #38
 // Collection
 "clubs"{
 	// Document
-	"club_id"{
+	"clubId"{
 		"name": xxx,
-		"players": [player_id_a, player_id_b, ...]
+		"players": [playerId_a, playerId_b, ...]
 	}
 	...
 }
@@ -116,14 +116,14 @@ Adressing issue #38
 // Collection
 "games"{
 	// Document
-	"game_id"{
+	"gameId"{
 		"date": date,
-		"club": club_id,
-		"start_time": unix timestamp,
-		"stop_time": unix timestamp,
-		"score_home":number,
-		"score_guest":number,
-		"players": [player_id_a, player_id_b, ...]
+		"club": clubId,
+		"starttime": unix timestamp,
+		"stoptime": unix timestamp,
+		"score":number,
+		"scoreOpponent":number,
+		"players": [playerId_a, playeId_b, ...]
 	}
 	...
 }
