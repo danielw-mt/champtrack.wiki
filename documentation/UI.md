@@ -82,7 +82,7 @@
 - Ef Score Anzeige
    - rechts anzeigen -> schneller mit Hand auswählen
    - gut scannbar 
-   - kann spieler mehr oder weniger an Kreis anordnen
+   - kann spieler mehr oder weniger an Kreis anordnen (Mitte = Kreis, Rückraummitte)
    - mehr Platz für Spielfeld -> Spielfeld zeigen aus der Richtung von Bank! (WICHTIG)
    - eine Farbe mit verschiedenen Saturierungen
 
