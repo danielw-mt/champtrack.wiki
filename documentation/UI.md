@@ -79,3 +79,8 @@
 ### Discuss:
 - color palette
 - Assist Exit Button 
+- Ef Score Anzeige
+   - rechts anzeigen -> schneller mit Hand auswählen
+   - gut scannbar 
+   - kann spieler mehr oder weniger an Kreis anordnen
+   - mehr Platz für Spielfeld -> Spielfeld zeigen aus der Richtung von Bank! (WICHTIG)
