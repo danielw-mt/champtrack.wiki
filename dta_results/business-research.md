@@ -5,4 +5,4 @@ Payments can be made throught firebase and stripe. A subscription model directly
 3839 clubs in Germany https://de.wikipedia.org/wiki/Deutscher_Handballbund
 
 # Pricing Model
-Pricing: low (only team), medium, hight
+Pricing: low (only one team), medium, hight
