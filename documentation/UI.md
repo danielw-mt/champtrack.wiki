@@ -85,3 +85,5 @@
    - kann spieler mehr oder weniger an Kreis anordnen
    - mehr Platz für Spielfeld -> Spielfeld zeigen aus der Richtung von Bank! (WICHTIG)
    - eine Farbe mit verschiedenen Saturierungen
+
+- Spieler Darstellung ist noch nicht generisch
