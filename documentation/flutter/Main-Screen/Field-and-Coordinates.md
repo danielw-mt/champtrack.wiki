@@ -36,7 +36,7 @@ The sector borders are simply lines which are desctibed by y=**gradient** * x + 
 The widget which paints the field and handles the coordinates is called CustomField. The flutter class CustomPaint is used for painting the geometries which carries the GestureDetector as child to get the coordinates. What had to be implemented is the Painter for CustomPaint (*FieldPainter*) and the handling of the coordinates (*SectorCalc*), both can be found in helper.dart.  
 With the parameter *bool leftSide* the shown field side can be changed.
 
-### *main_screen/field_helper.dart*:
+### *main_screen_field_helper.dart*:
 - **FieldPainter**: The geometries to be painted are defined in the function *paint*. Therefore, the parameter from fieldSizeParameter.dart are used.
   - The two ellipses (*canvas.drawOval*) are defined by their center, width and height. Width is ...MeterRadiusX * 2, height is ...MeterRadiusY * 2 and the center y-position is fieldHeigh / 2. The center x-position depends on if the left or right side is depicted, it is 0 or fieldWidth, respectively.
   - The sector borders (*canvas.drawLine*) are defined by two points, the start and end point of the line.
@@ -64,3 +64,25 @@ if (x,y) is still above the border below.
 # Swipe between left and right field side (Issue #65)
 To swipe between the painting of left and right field side, the flutter class [**PageView**](https://api.flutter.dev/flutter/widgets/PageView-class.html) is used. It takes as children the Widgets to swipe between, so in our case CustomField(leftSide: true) and CustomField(leftSide: false) which depicts the field on left and right side respectively.
 It is important to put the PageView or the Widget returning the PageView inside a SizedBox, otherwise there will be a rendering error.
+
+
+# Adapt field visualization to UI draft (Issue #89)
+![Bildschirmfoto_von_2022-05-26_12-00-16](uploads/a2a44e5e20c3ae6e3eed4123b9b7be13/Bildschirmfoto_von_2022-05-26_12-00-16.png)![Bildschirmfoto_von_2022-05-26_12-35-52](uploads/659f379c3ee2e3914cb115bab6142ab0/Bildschirmfoto_von_2022-05-26_12-35-52.png)
+
+- [main_screen_field_helper.dart] Change colors: The colors can be changed easily in the *drawOval* function of *FieldPainter*.
+
+
+- [main_screen_field_helper.dart] Add 7m line: The line is added with the *drawLine* function of *CustomPainter* in *FieldPainter*. It is defined by two points: (x1,y1) and (x2,y2). As the line is vertical, it is x1=x2 and is the first third between 6m and 9m line. y1 is a bit above halve the field height and y2 is a bit below. 
+
+
+- [main_screen_field_helper.dart] Add dashed 9m line: It is not supported well to draw dashes in flutter [stackoverflow](https://stackoverflow.com/questions/55858914/draw-dashed-arc-with-flutter), a new CustomPainter *DashedPathPainter* is added, the code is taken mainly from [stackoverflow](https://stackoverflow.com/questions/54019785/how-to-add-line-dash-in-flutter). It uses the function *drawPath* from CustomPainter, to convert the geometry (in our case the 9m oval) into a path and alternately draws a dash and a gap along the path.  
+  *CustomField* is adapted, so it uses a Stack to paint *DashedPathPainter* and *FieldPainter*.
+
+
+- [mainScreen.dart] Add border. A border is added around the field which has the same thickness as the 7m line and 9m dashed line. Therefore, a Container is added which takes the FieldSwitch as child and has the parameter *border: Border.all(width: fieldSizeParameter.lineSize))*.
+
+
+- [fieldSizeParameter.dart] Expand height to available height. *fieldHeight* is set to *screenHeight - toolbarHeight - paddingBottom - paddingTop - lineSize * 2*. So it takes all the height of the screen minus the height of the toolbar (*toolbarHeight*), other device specific bars on top and bottom (*paddingBottom*, *paddingTop*) and the upper and lower border arount the field (*lineSize*).
+
+
+- [main_screen_field_helper.dart]The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
