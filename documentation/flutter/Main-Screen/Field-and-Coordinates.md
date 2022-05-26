@@ -75,14 +75,14 @@ It is important to put the PageView or the Widget returning the PageView inside 
 - [main_screen_field_helper.dart] Add 7m line: The line is added with the *drawLine* function of *CustomPainter* in *FieldPainter*. It is defined by two points: (x1,y1) and (x2,y2). As the line is vertical, it is x1=x2 and is the first third between 6m and 9m line. y1 is a bit above halve the field height and y2 is a bit below. 
 
 
-- [main_screen_field_helper.dart] Add dashed 9m line: It is not supported well to draw dashes in flutter [stackoverflow](https://stackoverflow.com/questions/55858914/draw-dashed-arc-with-flutter), a new CustomPainter *DashedPathPainter* is added, the code is taken mainly from [stackoverflow](https://stackoverflow.com/questions/54019785/how-to-add-line-dash-in-flutter). It uses the function *drawPath* from CustomPainter, to convert the geometry (in our case the 9m oval) into a path and alternately draws a dash and a gap along the path.  
+- [main_screen_field_helper.dart] Add dashed 9m line: It is not supported well to draw dashes in flutter ([stackoverflow](https://stackoverflow.com/questions/55858914/draw-dashed-arc-with-flutter)), a new CustomPainter *DashedPathPainter* is added, the code is taken mainly from [stackoverflow](https://stackoverflow.com/questions/54019785/how-to-add-line-dash-in-flutter). It uses the function *drawPath* from CustomPainter, to convert the geometry (in our case the 9m oval) into a path and alternately draws a dash and a gap along the path.  
   [field.dart] *CustomField* is adapted, so it uses a Stack to paint *DashedPathPainter* and *FieldPainter*.
 
 
 - [mainScreen.dart] Add border. A border is added around the field which has the same thickness as the 7m line and 9m dashed line. Therefore, a Container is added which takes the FieldSwitch as child and has the parameter *border: Border.all(width: fieldSizeParameter.lineSize))*.
 
 
-- [fieldSizeParameter.dart] Expand height to available height. *fieldHeight* is set to *screenHeight - toolbarHeight - paddingBottom - paddingTop - lineSize * 2*. So it takes all the height of the screen minus the height of the toolbar (*toolbarHeight*), other device specific bars on top and bottom (*paddingBottom*, *paddingTop*) and the upper and lower border arount the field (*lineSize*).
+- [fieldSizeParameter.dart] Expand height to available height. *fieldHeight* is set to *screenHeight - toolbarHeight - paddingBottom - paddingTop - lineSize * 2*. So it takes all the height of the screen minus the height of the toolbar (*toolbarHeight*), other device specific bars on top and bottom (*paddingBottom*, *paddingTop*) and the upper and lower border around the field (*lineSize*).
 
 
 - [main_screen_field_helper.dart] The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
