@@ -22,3 +22,5 @@ Looks like this:
 - Add T-Shirt Icon from FlutterIcon:   
   A Shirt Icon was downloaded from [FlutterIcon](https://www.fluttericon.com/). To add it to our project a [how-to](https://www.freecodecamp.org/news/how-to-add-custom-icons-to-your-flutter-application/) was followed.  
   You get a zip folder by downloading the icon. The included TTF file is copied to the asset folder and the pubspec.yaml file needs an additional entry under *fonts*. The included dart file is copied into the lib/utils folder. This dart class can now be used as IconData inside the Constructor of an Icon.
+
+- Goal and Assist handling: Flutter state management Get is used to update the text on the upper right from "" to "Assist" after choosing a player for a goal. The color of this players button is changed also using get.
