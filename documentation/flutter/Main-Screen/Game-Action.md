@@ -1,8 +1,15 @@
-# Action Tracker
-A button that triggers an alert popup from [Rflutter alert](https://pub.dev/packages/rflutter_alert). The popup contains actions depending on the state of the game (attack or defense). Later this will be triggered from the main screen after a point is clicked on the field. 
+# Action Selection Menu (#63, #92)
+Action dialog using [Rflutter alert](https://pub.dev/packages/rflutter_alert). The popup contains actions depending on the state of the game (attack or defense). It is triggered when the user clicks on a point in the game field. If the field is set to the goal that does not belong to the user's team attack actions are suggested but if the home field can be seen defensive actions are suggested(see [parameters](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/parameters)). In the case that an offensive action is performed from the defensive side of the game the user can swipe in the action menu to select the respective other set of actions.
+
+**Attack actions**
+![grafik](uploads/aa952b7f8718734966f93e1d2f309636/grafik.png)
+
+**Defense actions**
+![grafik](uploads/76bb1a78fd99364534e18e22fae93aa1/grafik.png)
+
 
 # Player Selection Menu
-A dialog just like the action tracker that pops up from a button. You can select all players that are currently on the field to assign them an action. Later this will be automatically triggered after selecting an action in the action tracker. 
+A dialog just like the action tracker that pops up after an action is selected. You can select all players that are currently on the field to assign them an action. 
 
 # Adapt player popup menu to UI draft (Issue #90)
 Looks like this:   
@@ -24,3 +31,5 @@ Looks like this:
   You get a zip folder by downloading the icon. The included TTF file is copied to the asset folder and the pubspec.yaml file needs an additional entry under *fonts*. The included dart file is copied into the lib/utils folder. This dart class can now be used as IconData inside the Constructor of an Icon.
 
 - Goal and Assist handling: Flutter state management Get is used to update the text on the upper right from "" to "Assist" after choosing a player for a goal. The color of this players button is changed also using get.
+
+- after a player is selected the button where the player icon used to be will be change to no "assist" (#92)
