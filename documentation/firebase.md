@@ -5,6 +5,10 @@ The Google Account is used for Firebase Database. We use Firestore service from 
 
 # Set up
 
+## Installing Firebase CLI
+https://firebase.google.com/docs/cli#setup_update_cli
+You can put the binary .exe file in the root of your projects directory.
+
 Adressing issue #36
 
 ## Set Up Cloud Firestore DB (only once for entire project)
@@ -29,6 +33,14 @@ To use firebase in our Flutter project you need to install the plugin with `flut
 # Database layout
 
 Adressing issue #38
+
+
+## Selecting a project
+Run in your terminal:
+`firebase projects:list`
+![grafik](uploads/8ef921503ac2a738451ff8780218e7e4/grafik.png)
+
+
 
 ## Firestore: General information
 
