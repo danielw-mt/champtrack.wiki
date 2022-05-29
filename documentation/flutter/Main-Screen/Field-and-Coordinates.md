@@ -86,3 +86,19 @@ It is important to put the PageView or the Widget returning the PageView inside 
 
 
 - [main_screen_field_helper.dart] The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
+
+
+  # Implement player bar with eff scores (Issue #91)
+  [ef_score_bar.dart]
+
+![Bildschirmfoto_von_2022-05-29_17-56-57](uploads/ec68669b1698f9db502253d858ec8719/Bildschirmfoto_von_2022-05-29_17-56-57.png)        ![Bildschirmfoto_von_2022-05-29_17-57-17](uploads/8e7ba4a36f05f43897b9a0094cd46d09/Bildschirmfoto_von_2022-05-29_17-57-17.png)        ![Bildschirmfoto_von_2022-05-29_17-57-29](uploads/03d4f2c28b58ce2a37ba0b28d02c6ec1/Bildschirmfoto_von_2022-05-29_17-57-29.png)
+
+- Widget *ButtonBar*: Widget that builds the column with buttons for both permanent efscore bar and player changing popup. The list of Buttons is given as parameter and Flutters [ListView Class](https://api.flutter.dev/flutter/widgets/ListView-class.html) is used to arrange them in a list.
+
+- Widget *EfScoreBar*: The main Widget representing the button ef-score bar with use of *ButtonBar* and builds all neccessary buttons for the player on field.
+
+- Function *showPopup*: Uses Flutters [AlertDialog Class](https://api.flutter.dev/flutter/material/AlertDialog-class.html) to open a Popup and *ButtonBar* to show the buttons. The function is called by pressing a button on ef-score bar or the plus button in the first popup.
+
+- Function *buildPlayerButton*: Returns a *Container* with a *TextButton* as Obx Widget. Obx Widget means, that our state control library Get is used to change the buttons content after a global variable changed. Here it is needed to update the buttons after a player was changed.
+
+- Function *buildPlusButton*: Builds the Plus-Button which is shown in the first popup after pressing a player. Pressing it, *showPopup* function is called and opens a popup with all players which are not on the field.
