@@ -1,4 +1,3 @@
-### Tool
 [**Figma**](https://www.figma.com/)
 - easy to use, mobile app
 - pricing: 3 free project (Starter -> NOT private)
