@@ -4,3 +4,21 @@
 ### Main Screen - Abwehr
 ![image](uploads/eb727ffbe0bf15b6db9b29f44fed2e8c/image.png)
 
+### Aktionen - Auswahl
+![image](uploads/7d8c1f4b24d0cb49cec3cf16d4792dcf/image.png)
+
+### Spielerauswahl - Scorer
+![image](uploads/7c118e3afea4dd055cfd3d8ebfc9c094/image.png)
+
+### Spielerauswahl - Assist
+![image](uploads/2f625a4e82664134902b69eecbc03916/image.png)
+
+### Spielerwechsel
+![image](uploads/45315aa7064b621ec7ae3ff76f462a81/image.png)
+
+### Kritische Phase
+![image](uploads/e3a5a7c68056e21c65b1c195d5af15ed/image.png)
+
+### Aktion Feed
+![image](uploads/1ef655c27c712bbc8adf225f229c174a/image.png)
+![image](uploads/0715b7a944d8762f6c3dd91145eff28b/image.png)
