@@ -8,7 +8,7 @@ Payments can be made throught firebase and stripe. A subscription model directly
 Pricing: low (only one team), medium, hight + Einführungskosten
 - Free trial: track 3 matches for free
 - Basic 15€ / Month: only one team, just live tracking features, only the last game gets saved for analysis
-- Medium 110€ / Month: 10 teams, live tracking, post-game stats, team-management
+- Medium 110€ / Month: 5 teams, live tracking, post-game stats, team-management
 - Premium 430€ / Month: Unlimited teams, live tracking, post-game stats, win-score and tactical suggestions, premium-support, postgame follow up, smartphone app for realtime
 TODO: investigate if having multiple trainers / accounts for the club is a valuable feature
 
