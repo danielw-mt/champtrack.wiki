@@ -6,3 +6,23 @@ Payments can be made throught firebase and stripe. A subscription model directly
 
 # Pricing Model
 Pricing: low (only one team), medium, hight
+
+Handball Bundesliga Verbände verdienen 500k - 10000k € im Jahr (Bundesanzeiger)
+
+# Other Apps
+
+https://app.planet.training/login
+
+Learn Handball
+https://www.learnhandball.com/
+https://play.google.com/store/apps/details?id=com.learnhandball.learn_sports_app&hl=en&gl=US
+http://handball-apps.de/
+
+Taktikboard
+https://apps.apple.com/de/app/taktikboard-f%C3%BCr-handball/id861263196
+
+MeinHandball Statistik und News
+https://play.google.com/store/apps/details?id=de.sishandball.meinSIS_1_1&referrer=utm_source%3Dmeinsis.de%26utm_medium%3Ddownload-link
+
+Handball Taktiktafel
+https://play.google.com/store/apps/details?id=com.jenda.handballboard
