@@ -15,6 +15,7 @@
 
 ### Spielerwechsel
 ![image](uploads/45315aa7064b621ec7ae3ff76f462a81/image.png)
+![image](uploads/73bab9fd71afe09416fe59dc94d29b7a/image.png)
 
 ### Kritische Phase
 ![image](uploads/e3a5a7c68056e21c65b1c195d5af15ed/image.png)
@@ -22,3 +23,6 @@
 ### Aktion Feed
 ![image](uploads/1ef655c27c712bbc8adf225f229c174a/image.png)
 ![image](uploads/0715b7a944d8762f6c3dd91145eff28b/image.png)
+
+# Time
+![image](uploads/ebb0e78990de8483d73e63eff5c80cd6/image.png)
