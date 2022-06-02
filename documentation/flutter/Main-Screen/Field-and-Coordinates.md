@@ -1,3 +1,13 @@
+# Portrait Mode
+As soon as the main screen is opened the app is forced into portrait mode.
+
+_mainScreen.dart_
+` SystemChrome.setPreferredOrientations([
+      DeviceOrientation.landscapeRight,
+      DeviceOrientation.landscapeLeft,
+    ]);
+`
+
 # Get coordinates of a click on screen (Issue #52)
 The flutter class [**GestureDetector**](https://api.flutter.dev/flutter/widgets/GestureDetector-class.html) is used which has an attribute onTapDown where you can insert a function of TabDownDetails. TabDownDetails *details* carries information about the coordinates on the screen. *details.globalPosition* gives the global coordinates of the whole screen. We need *details.localPosition* which gives the local position of its parent, which is the field image in our case.  
 
