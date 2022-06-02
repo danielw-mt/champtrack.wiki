@@ -2,7 +2,8 @@
 As soon as the main screen is opened the app is forced into portrait mode.
 
 _mainScreen.dart_
-` SystemChrome.setPreferredOrientations([
+` 
+SystemChrome.setPreferredOrientations([
       DeviceOrientation.landscapeRight,
       DeviceOrientation.landscapeLeft,
     ]);
