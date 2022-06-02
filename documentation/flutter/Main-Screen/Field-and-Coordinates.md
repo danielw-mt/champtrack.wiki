@@ -103,7 +103,13 @@ It is important to put the PageView or the Widget returning the PageView inside 
   # Implement player bar with eff scores (Issue #91)
   [ef_score_bar.dart]
 
+First implementation (Issue #91):     
 ![Bildschirmfoto_von_2022-05-29_17-56-57](uploads/ec68669b1698f9db502253d858ec8719/Bildschirmfoto_von_2022-05-29_17-56-57.png)        ![Bildschirmfoto_von_2022-05-29_17-57-17](uploads/8e7ba4a36f05f43897b9a0094cd46d09/Bildschirmfoto_von_2022-05-29_17-57-17.png)        ![Bildschirmfoto_von_2022-05-29_17-57-29](uploads/03d4f2c28b58ce2a37ba0b28d02c6ec1/Bildschirmfoto_von_2022-05-29_17-57-29.png)
+
+Second implementation (Issue #128)      
+![Bildschirmfoto_von_2022-06-02_17-35-35](uploads/73ea7a12cae8c664486342d4d3ee9126/Bildschirmfoto_von_2022-06-02_17-35-35.png)                 ![Bildschirmfoto_von_2022-06-02_17-36-21](uploads/61cc01b78787876cb112b7471b69736f/Bildschirmfoto_von_2022-06-02_17-36-21.png)
+
+- For the colorcoding of the efscore Flutters [Rainbow Class](https://pub.dev/packages/rainbow_color) is used.
 
 - Widget *ButtonBar*: Widget that builds the column with buttons for both permanent efscore bar and player changing popup. The list of Buttons is given as parameter and Flutters [ListView Class](https://api.flutter.dev/flutter/widgets/ListView-class.html) is used to arrange them in a list.
 
