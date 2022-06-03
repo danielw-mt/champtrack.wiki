@@ -30,6 +30,10 @@ Used Commands:
 
 To use firebase in our Flutter project you need to install the plugin with `flutter pub add cloud_firestore` or just push `pub get` in your IDE.
 
+## Gui Tool
+
+https://refiapp.io allows to edit firestore in a table view. This makes life much easier than using the editor in the browser.
+
 # Database layout
 
 Adressing issue #38
