@@ -108,7 +108,8 @@ Run in your terminal:
 	// Document
 	"playerId"{
 		"name":xxx,
-		"club": clubId
+		"club": clubId,
+                "team": teamId,
 		"games": [gameId_1, gameId_2, ...]
 		"positions": [position_a, ...]
 	}
@@ -119,6 +120,8 @@ Run in your terminal:
 "teams"{
 	// Document
 	"teamId"{
+                // TODO add clubID
+                "clubId": xxxxxxxx,
 		"name": xxx,
 		"players": [playerId_a, playerId_b, ...]
 	}
