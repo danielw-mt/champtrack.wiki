@@ -100,7 +100,7 @@ It is important to put the PageView or the Widget returning the PageView inside 
 - [main_screen_field_helper.dart] The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
 
 
-  # Implement player bar with eff scores (Issue #91)
+  # Implement player bar with eff scores (Issue #91, #128)
   [ef_score_bar.dart]
 
 First implementation (Issue #91):     
