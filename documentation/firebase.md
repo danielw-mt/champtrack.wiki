@@ -111,7 +111,8 @@ Run in your terminal:
 "players"{
 	// Document
 	"playerId"{
-		"name":xxx,
+		"firstName":xxx,
+                "lastName": xxx,
 		"club": clubId,
                 "team": teamId,
 		"games": [gameId_1, gameId_2, ...]
