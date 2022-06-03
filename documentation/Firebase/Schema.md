@@ -5,19 +5,19 @@
 // Collection
 "gameData": {
 	//Document
-        "gameId": {
+        "(reference) collection/games/doc/gameId": {
             // Collection
             "actions": {
                 // Document
                 "actionId": {
-                    "clubId":id,
-                    "gameId":id,
-                    "playerId":id,
-                    "type":attack/defense,
-                    "actionType":id,
-                    "throwLocation":coordinates/sector,
-                    "timestamp":unix time,
-                    "relativeTime": seconds since game start
+                    "teamId":(reference) collection/teams/doc/{teamId},
+                    "gameId":(reference) collection/games/doc/{gameId},
+                    "playerId":(reference) collection/players/doc/{playerId},
+                    "type":(string) "attack" or "defense",
+                    "actionType":(string) i.e. "goal",
+                    "throwLocation":(string) i.e. "sector 3 and not in 6m and not in 9m",
+                    "timestamp":(number) unix time i.e. 1653904889704,
+                    "relativeTime": (number) seconds since game start
                 }  
                 ...    
             }
@@ -30,12 +30,12 @@
 "players"{
 	// Document
 	"playerId"{
-		"firstName":xxx,
-                "lastName": xxx,
-		"club": clubId,
-                "team": teamId,
-		"games": [gameId_1, gameId_2, ...]
-		"positions": [position_a, ...]
+		"firstName": (string) i.e. "Tobias",
+                "lastName": (string) i.e. "Buck",
+		"club": (reference) collection/teams/doc/{clubId},
+                "team": (reference) collection/teams/doc/{teamId},
+		"games": (array) [ (reference) collection/games/{gameId}, ...]
+		"positions": (array) [ (string) position_a, ...]
 	}
 	...
 }
@@ -45,9 +45,9 @@
 	// Document
 	"teamId"{
                 // TODO add clubID
-                "clubId": xxxxxxxx,
-		"name": xxx,
-		"players": [playerId_a, playerId_b, ...]
+                "clubId": (reference) collection/clubs/doc/{clubId},
+		"name": (string) i.e. "A Jugend",
+		"players": (array) [ (reference) collections/ ...]
 	}
 	...
 }
