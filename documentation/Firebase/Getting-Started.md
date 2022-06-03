@@ -39,7 +39,9 @@ https://refiapp.io allows to edit firestore in a table view. This makes life muc
 Adressing issue #38
 
 
-## Selecting a project
+## Selecting a project to work
+Disclaimer: this does not seem to work 100% yet
+
 Run in your terminal:
 `firebase projects:list`
 ![grafik](uploads/8ef921503ac2a738451ff8780218e7e4/grafik.png)
