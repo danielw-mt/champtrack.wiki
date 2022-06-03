@@ -44,10 +44,10 @@
 "teams"{
 	// Document
 	"teamId"{
-                // TODO add clubID
                 "clubId": (reference) collection/clubs/doc/{clubId},
 		"name": (string) i.e. "A Jugend",
-		"players": (array) [ (reference) collections/ ...]
+		"players": (array) [ (reference) /players/{playerId}, ...],
+                "onFieldPlayers": (array) [ (reference) /players/{playerId}, ...]
 	}
 	...
 }
