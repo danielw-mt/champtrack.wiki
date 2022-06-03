@@ -116,9 +116,9 @@ Run in your terminal:
 }
 
 // Collection
-"clubs"{
+"teams"{
 	// Document
-	"clubId"{
+	"teamId"{
 		"name": xxx,
 		"players": [playerId_a, playerId_b, ...]
 	}
