@@ -5,10 +5,19 @@
 | cell | cell | cell |
 
 ## Project description
-Die Ef-Score (hier später richtigen Namen einfügen) App hat das Ziel, Statistiken für Handball Trainer zu erheben und in Echtzeit wiederzugeben. Sodass der Trainer zu jeder Zeit alle notwendigen Daten zur Unterstützung seiner Entscheidungen zur Verfügung hat.
-Parameter, die für jeden individuell getrackt werden können, sind z. B.: Tor, Assists, Fouls, Zeitstrafen und technische Fehler. Für jede Aktion wird außerdem vermerkt, zu welcher Zeit und wo auf dem Spielfeld sie stattgefunden hat. Das ermöglicht Trainern in der Nachbetrachtung nachzuvollziehen, welche Spieler in welchen Situationen besonders gut agieren und wann ein Spieler möglicherweise besser ausgewechselt werden sollte.
 
-Neben dem Mehrwert während eines Spieles erlaubt es unsere Applikation auch rückblickend Statistiken über Abwehr und Angriff separat zu betrachten. Das ermöglicht dem Trainer von Spieltag zu Spieltag zu evaluieren, ob seine vorgenommen Trainingsanpassungen sich positiv auf die Spielverläufe und Ergebnisse ausgewirkt haben oder ob weitere Anpassungen nötig sind.
+The HB-Performance App aims to collect and display statistics for handball coaches in real-time. So that the coach has all the necessary data to support his decisions at any time.
+Parameters that can be tracked for everyone individually are for example goals, assists, fouls, time penalties, and technical errors. For each action, it is also noted where and when it took place. This allows coaches to see in retrospect which players performed particularly well in which situations and when a player might be better substituted.
+
+In addition to the added value during a match, our application also allows retrospective statistics on defense and offense to be viewed separately. This enables the coach to evaluate from match day to match day whether the training adjustments he has made have had a positive effect on the match progress and results or whether further adjustments are necessary.
+
+
+Die HB-Performance App hat das Ziel, Statistiken für Handball Coaches zu erheben und in Echtzeit wiederzugeben. Sodass der Coach zu jeder Zeit alle notwendigen Daten zur Unterstützung seiner Entscheidungen zur Verfügung hat.
+Parameter, die für jeden individuell getrackt werden können, sind z. B.: Tor, Assists, Fouls, Zeitstrafen und technische Fehler. Für jede Aktion wird außerdem vermerkt, zu welcher Zeit und wo auf dem Spielfeld sie stattgefunden hat. Das ermöglicht Coaches in der Nachbetrachtung nachzuvollziehen, welche Player in welchen Situationen besonders gut agieren und wann ein Player möglicherweise besser ausgewechselt werden sollte.
+
+Neben dem Mehrwert während eines Spieles erlaubt es unsere Applikation auch rückblickend Statistiken über Abwehr und Angriff separat zu betrachten. Das ermöglicht dem Coach von Spieltag zu Spieltag zu evaluieren, ob seine vorgenommen Trainingsanpassungen sich positiv auf die Spielverläufe und Ergebnisse ausgewirkt haben oder ob weitere Anpassungen nötig sind.
+
+
 
 ## Team info
 | First name | Last name |  ECTS splitting*  |  FAU ID  | email | Team role |
