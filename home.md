@@ -1,4 +1,4 @@
-# Project name
+# Champtrack & The HB-Performance App
 ## Team picture and logo
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
