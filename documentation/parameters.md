@@ -33,6 +33,7 @@ TODO in the scope of issue #60
 ![Draft_1-13](uploads/61cb0c3b2ee3c68d8d992e9d8054644f/Draft_1-13.jpg)
 
 ## Begriff Glossar
+Issue #64
 
 | Begriff | Beschreibung|
 --- | --- |
