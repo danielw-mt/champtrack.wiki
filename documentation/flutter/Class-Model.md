@@ -1,4 +1,4 @@
-![class_diagram_draft.drawio.svg](uploads/7b6183c8d370693d3ec306c4e17946ef/class_diagram_draft.drawio.svg)
+![class_diagram_draft.drawio.svg](uploads/ddff949f9feb6ba4a156254f0f6ddf9f/class_diagram_draft.drawio.svg)
 
 # Detailed Description
 ## Ef-Score Calculation
