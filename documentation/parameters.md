@@ -2,7 +2,7 @@
 
 Issue #24, Issue #93
 
-|Parameter |Angriff / Abwehr  | Gewichtung|Variablenname in `constants/game_actions.dart`|
+|Parameter |Angriff / Abwehr  | Gewichtung|Variablenname in  `constants/game_actions.dart`|
 --- | --- | ---|---|
 |Tore Position|Angriff|5|`goalPos`|
 |Tore in 9m|Angriff|4|`goalUnderNine`|
