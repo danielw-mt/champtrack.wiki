@@ -1,5 +1,5 @@
 ### Main Screen - Angriff
-![image](uploads/c2eb01c437b2676595573f481e1110f6/image.png)
+![image](uploads/62641cf42202e3f0f22dc480dc4fa273/image.png)
 
 ### Main Screen - Abwehr
 ![image](uploads/ffc522ed09085f4f43f457c77f39efc3/image.png)
