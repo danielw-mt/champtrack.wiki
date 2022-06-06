@@ -62,7 +62,7 @@
 		"stoptime": unix timestamp,
 		"score":number,
 		"scoreOpponent":number,
-		"players": [playerId_a, playeId_b, ...]
+		"players": (array) [(string) playerId_a, (string) playeId_b, ...]
 	}
 	...
 }
