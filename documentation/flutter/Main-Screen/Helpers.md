@@ -1,1 +1,2 @@
 # Adapt app bar (Issue #139)
+According to our UI draft the app bar was removed from all scaffold screens and replaced by a menu button in the top left. Therefore, the *appBar* parameter in the Scaffolds was replaced by a *drawer* and *key* parameter. The *drawer* parameter is given our NavDrawer() menu and for the keyy
