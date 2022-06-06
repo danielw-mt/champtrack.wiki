@@ -1,8 +1,8 @@
 ### Main Screen - Angriff
-![image](uploads/b321cf291f5812f3efba5c6d5647d170/image.png)
+![image](uploads/c2eb01c437b2676595573f481e1110f6/image.png)
 
 ### Main Screen - Abwehr
-![image](uploads/eb727ffbe0bf15b6db9b29f44fed2e8c/image.png)
+![image](uploads/ffc522ed09085f4f43f457c77f39efc3/image.png)
 
 ### Aktionen - Auswahl
 ![image](uploads/7d8c1f4b24d0cb49cec3cf16d4792dcf/image.png)
