@@ -2,7 +2,7 @@
 ## Team picture and logo
 | Team | Logo | Logo Partner |
 | ------ | ------ | ------ |
-| cell | cell | cell |
+| Champtrack | ![Logo_selected](uploads/e07e1cfccd11a49030d681c9b45d7e77/Logo_selected.png) | HC Erlangen |
 
 ## Project description
 
