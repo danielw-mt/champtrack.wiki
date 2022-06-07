@@ -35,7 +35,8 @@
 		"club": (reference) collection/teams/doc/{clubId},
                 "team": (reference) collection/teams/doc/{teamId},
 		"games": (array) [ (reference) collection/games/{gameId}, ...]
-		"positions": (array) [ (string) position_a, ...]
+		"positions": (array) [ (string) position_a, ...],
+                "number": (string) i.e. "11"
 	}
 	...
 }
