@@ -17,7 +17,7 @@ Parameter, die für jeden individuell getrackt werden können, sind z. B.: Tor, 
 
 Neben dem Mehrwert während eines Spieles erlaubt es unsere Applikation auch rückblickend Statistiken über Abwehr und Angriff separat zu betrachten. Das ermöglicht dem Coach von Spieltag zu Spieltag zu evaluieren, ob seine vorgenommen Trainingsanpassungen sich positiv auf die Spielverläufe und Ergebnisse ausgewirkt haben oder ob weitere Anpassungen nötig sind.
 
-![image](uploads/940fa9cbad961f53e8d78292c4cba50b/image.png)
+{{IMG_2071.png}}
 
 ## Team info
 | First name | Last name |  ECTS splitting*  |  FAU ID  | email | Team role |
