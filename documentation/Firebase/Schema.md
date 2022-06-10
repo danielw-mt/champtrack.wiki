@@ -48,7 +48,8 @@
                 "clubId": (reference) collection/clubs/doc/{clubId},
 		"name": (string) i.e. "A Jugend",
 		"players": (array) [ (reference) /players/{playerId}, ...],
-                "onFieldPlayers": (array) [ (reference) /players/{playerId}, ...]
+                "onFieldPlayers": (array) [ (reference) /players/{playerId}, ...],
+                "type": (string) "men" or "women" or "youth"
 	}
 	...
 }
