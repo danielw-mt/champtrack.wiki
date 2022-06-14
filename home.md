@@ -59,6 +59,8 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 [Sprint Review 2](sprint_reviews/sprint_review_2) <br>
 [Sprint Review 3](sprint_reviews/sprint_review_3) <br>
 
+### Midsemester Presentation
+
 ### DTA Results
 [Business model canvas](dta_results/business_model_canvas)
 
