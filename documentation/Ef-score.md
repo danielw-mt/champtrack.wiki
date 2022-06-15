@@ -1,3 +1,5 @@
+## Ef-Score Player
+
 Issue #24
 
 Diese Seite formuliert den Ef-Score in Worten aus, wie er im file "statistik_U19_21_22.numbers" ab Zeile 37 genutzt wird.
@@ -27,6 +29,16 @@ Ef-Score
 
 Die Unterteilung in Blöcke ist ausschließlich zur besseren Lesbarkeit.
 
+## Ef-Score Torwart
 
+Issue #177
+
+Ef-Score  
+= ((Paraden_Gesamt \* 100) / (Paraden_Gesamt + Gegentore))  
+\+ ((Paraden_Außen + Paraden_Sonstige) * 2)  
+\+ (Assists * 1,5)  
+\+ (Tor * 1,5)    
+\- (Fehlpässe * 2)  
+\- (Fehlwurf * 2)  
 
 
