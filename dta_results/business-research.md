@@ -39,3 +39,9 @@ https://sport-stats.de/
 # Marketing
 * use Pro Handball Players and endorse the app in marketing materials
 * create content on a Youtube Channel and Blog about the app and about handball strategy in general => build a brand
+
+
+# Differentiation
+* Usability Fokus: UI fokussiert sich nur auf die essentiellsten Features, um das reibungslose Tracken bei chaotischen Handballspielen zu ermöglichen und eine Verfälschung der Eingaben durch Correction Bias / mental overload zu eliminieren. UX ist im App Markt einer der wichtigsten Aspekte. Wenn wir dann noch das mit der Anzahl an Usern mit denen wir es getestet haben untermauern können ist das ein starkes Argument.
+* Ef-score & Live stats: erlauben es dem Trainer während dem Spiel schnell und intuitiv Entscheidungen zu treffen, damit dieser sich auch auf andere Tasks konzentrieren kann
+* Business structure: größeres Champtrack Team d.h. mehr Support für den Kunden und bessere Skalierbarkeit durch Sales Team sowie Crossplatform Funktionalität.
