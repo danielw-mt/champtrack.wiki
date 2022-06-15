@@ -33,6 +33,9 @@ https://play.google.com/store/apps/details?id=de.sishandball.meinSIS_1_1&referre
 Handball Taktiktafel
 https://play.google.com/store/apps/details?id=com.jenda.handballboard
 
+Handball stats
+https://sport-stats.de/
+
 # Marketing
 * use Pro Handball Players and endorse the app in marketing materials
 * create content on a Youtube Channel and Blog about the app and about handball strategy in general => build a brand
