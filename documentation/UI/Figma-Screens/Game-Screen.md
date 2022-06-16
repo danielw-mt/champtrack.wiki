@@ -6,7 +6,7 @@
 
 ### Aktionen - Auswahl
 ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png)
-![torwart_auswahl](uploads/289bf667c80627d776d8365fa1223944/torwart_auswahl.png)
+![torwart_auswahl](uploads/ca60aaf0b81e42ce57adb64705f960e9/torwart_auswahl.png)
 
 ### Spielerauswahl - Scorer
 ![image](uploads/56c371faca1206c972dfc4f1dfd202c7/image.png)
