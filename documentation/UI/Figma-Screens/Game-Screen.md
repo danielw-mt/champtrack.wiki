@@ -1,7 +1,7 @@
-### Main Screen - Angriff
+### Angriff
 ![image](uploads/62641cf42202e3f0f22dc480dc4fa273/image.png)
 
-### Main Screen - Abwehr
+### Abwehr
 ![image](uploads/2c62b63872d70bc76e6cd54ebb44dbe2/image.png)
 
 ### Aktionen - Auswahl
