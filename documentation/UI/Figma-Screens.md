@@ -39,7 +39,6 @@
 
 ### Aktionen - Auswahl
 ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png)
-![image](uploads/58202027d611e4a311dd637f52cc8ba6/image.png)
 
 
 ### Spielerauswahl - Scorer
