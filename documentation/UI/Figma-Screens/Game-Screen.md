@@ -1,8 +1,8 @@
 ### Angriff
-![image](uploads/62641cf42202e3f0f22dc480dc4fa273/image.png)
+![image](uploads/c869561907645d269bb02e7decb6c01a/image.png)
 
 ### Abwehr
-![image](uploads/2c62b63872d70bc76e6cd54ebb44dbe2/image.png)
+![image](uploads/c1ee0de5e020b9cb4d5ce8447b734455/image.png)
 
 ### Aktionen - Auswahl
 ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png)
