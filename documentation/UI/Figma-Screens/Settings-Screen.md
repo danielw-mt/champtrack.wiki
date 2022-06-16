@@ -1,1 +1,26 @@
-e
+### Side Menu
+<p float="left">
+  <img src="uploads/b9c497fcdd20adc37bdc2747bc31de2c/image.png" width="250" />
+  <img src="uploads/a19a967e4ed8c2ac91afc7421893c066/image.png" width="250" /> 
+</p>
+
+### Menu Settings - Mannschaften
+![image](uploads/2fa0f09facd3c60af8e051d4ad71aa66/image.png)
+
+### Mannschaften - Player
+![image](uploads/3947cd87d1c72474d3f81e58212c6fdf/image.png)
+
+### Mannschaften Spiele
+![image](uploads/06e629010f9fe44d14db645b69c88537/image.png)
+
+### Add / Edit Player
+<p float="left">
+  <img src="uploads/2da1a242548173871ae1b52d01290ea6/image.png" width="250" />
+  <img src="uploads/954828b69f1b93233f5f87c40b976705/image.png" width="250" /> 
+</p>
+
+### Add / Edit Game
+<p float="left">
+  <img src="uploads/a28e66913b825638cf707581852820df/image.png" width="250" />
+  <img src="uploads/eca503ece3e67be0f9f4f31940d34644/image.png" width="250" /> 
+</p>
