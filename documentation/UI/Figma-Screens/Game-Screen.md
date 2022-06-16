@@ -36,3 +36,6 @@
 ### Time - kritische Phase
 ![image](uploads/3461e5201726034d9cf2a4a323410ea3/image.png)
 ![image](uploads/c244979d7492acddf99e070f959b0583/image.png)
+
+### 2 min Strafe - Spieler ausgegraut
+![image](uploads/028db015982fa982f0b340c42150879b/image.png)
