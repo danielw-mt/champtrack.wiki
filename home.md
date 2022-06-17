@@ -67,13 +67,6 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 
 ### Documentation
 [Ef Score](documentation/Ef Score)  
-[UI](documentation/UI)  
-[firebase](documentation/firebase)  
-**Flutter**   
-  - [Helper Screen](documentation/flutter/Helper Screen)  
-  - [Main Screen/Field and Coordinates](documentation/flutter/Main Screen/Field and Coordinates)  
-  - [Settings Screen](documentation/flutter/Settings Screen)  
-  - [first_steps](documentation/flutter/first_steps)  
 
 [Literature research](documentation/literature_research)  
 [Parameters](documentation/parameters)  
