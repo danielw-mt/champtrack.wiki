@@ -1,5 +1,5 @@
 
-## Preliminary draft
+## NoSQL Schema
 
 ```plaintext
 // Collection
@@ -32,6 +32,7 @@
 	"playerId"{
 		"firstName": (string) i.e. "Tobias",
                 "lastName": (string) i.e. "Buck",
+                "nickName": (string) i.e. "Toby",
 		"club": (reference) collection/teams/doc/{clubId},
                 "team": (reference) collection/teams/doc/{teamId},
 		"games": (array) [ (reference) collection/games/{gameId}, ...]
