@@ -50,7 +50,7 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 ### Presentations
 | Presentation | File |
 | ------ | ------ |
-| Midsemester presentation | cell |
+| Midsemester presentation | [Midsemester Presentation](midsemester presentation) |
 | Pitch | cell | 
 | Project slide | cell |
 
