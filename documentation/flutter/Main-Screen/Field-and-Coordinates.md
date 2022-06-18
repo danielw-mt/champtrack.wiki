@@ -77,6 +77,17 @@ if (x,y) is still above the border below.
 To swipe between the painting of left and right field side, the flutter class [**PageView**](https://api.flutter.dev/flutter/widgets/PageView-class.html) is used. It takes as children the Widgets to swipe between, so in our case CustomField(leftSide: true) and CustomField(leftSide: false) which depicts the field on left and right side respectively.
 It is important to put the PageView or the Widget returning the PageView inside a SizedBox, otherwise there will be a rendering error.
 
+# Automatic Switch to other field side (Issue #167)
+After goal, err throw and block&steal an automatic switch to the defense side (in goal, err throw case) and attack side (in block&steal case) is implemented. This works with a *static PageController* for the **FieldSwitch** widget that holds the PageView for switching between both sides. The [PageController](https://api.flutter.dev/flutter/widgets/PageController-class.html) is for programmatically changing the displayed children in a PageView widget.     
+In playermenu.dart the logic for the automatic switch is implemented. If the global variables *fieldIsLeft* (is the left or right field side shown in this moment?) and *attackIsLeft* (is the left or right side the offense side?) have the right combination of bool values and one of the above mentioned actions happened, with FieldSwitch.pageController.jumpToPage(0/1) the displayed field side is changed.   
+
+As for a static *PageController* (as well as when it is saved in a getx controller) there are automatically positions attached which bring up an error (which is not understood), the following code lines are used: 
+
+        while (FieldSwitch.pageController.positions.length > 1) {
+          FieldSwitch.pageController
+              .detach(FieldSwitch.pageController.positions.first);
+        }
+
 
 # Adapt field visualization to UI draft (Issue #89)
 ![Bildschirmfoto_von_2022-05-26_12-00-16](uploads/a2a44e5e20c3ae6e3eed4123b9b7be13/Bildschirmfoto_von_2022-05-26_12-00-16.png)![Bildschirmfoto_von_2022-05-26_12-35-52](uploads/659f379c3ee2e3914cb115bab6142ab0/Bildschirmfoto_von_2022-05-26_12-35-52.png)
@@ -98,4 +109,5 @@ It is important to put the PageView or the Widget returning the PageView inside 
 
 
 - [main_screen_field_helper.dart] The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
+
 
