@@ -1,6 +1,6 @@
 # Sprint Review 1
 
-siehe [09.06 Sprint Review + Meeting Johannes](organization/09.06 Sprint Review + Meeting Johannes)  
+siehe [09.06 Sprint Review + Meeting Johannes](../organization/09.06 Sprint Review + Meeting Johannes)  
 
 ## Pictures
 
