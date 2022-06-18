@@ -33,3 +33,6 @@ Looks like this:
 - Goal and Assist handling: Flutter state management Get is used to update the text on the upper right from "" to "Assist" after choosing a player for a goal. The color of this players button is changed also using get.
 
 - after a player is selected the button where the player icon used to be will be change to no "assist" (#92)
+
+# Logic
+TODO Actions are only stored after a player was selected
