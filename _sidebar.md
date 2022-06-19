@@ -1,6 +1,6 @@
-### [All pages](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/pages)
+This sidebar is customized. You can add new pages here by clicking 'Edit sidebar' above. To see all pages that exist in the Wiki click [here](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/pages)
 
-Custom sidebar. You can add new pages here by clicking Edit sidebar above
+
 
 <details>
 <summary>Firebase</summary>
