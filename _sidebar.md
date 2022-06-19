@@ -1,5 +1,13 @@
 This sidebar is customized. You can add new pages here by clicking 'Edit sidebar' above. To see all pages that exist in the Wiki click [here](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/pages)
 
+
+
+* [Home](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/home)
+* [Ef Score](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Ef-score)
+* [literature_research ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/literature_research)
+* [parameters](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/parameters)
+* [software](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/software)
+
 <details>
 <summary>Firebase</summary>
 
@@ -10,6 +18,75 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 
 <details>
 <summary>UI</summary>
-No pages in here yet
+
+* [Design Choices](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Design-Choices)
+
+
+<details>
+<summary>Figma Screens </summary>
+
+* [Game Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Game-Screen)
+* [Home Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Home-Screen)
+* [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Settings-Screen)
 </details>
 
+* [Tool](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Tool)
+* [Colors](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/colors)
+
+</details>
+
+
+<details>
+<summary>Flutter</summary>
+
+* [App Settings ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/App-Settings)
+* [Class Model and Data ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Class-Model-and-Data)
+* [Feed](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Feed)
+* [First Steps](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/First-Steps)
+* [Helper Screen ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Helper-Screen)
+* [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen) 
+* [Starting a new Game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
+* [State Management](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/State-Management) 
+* [Testing](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Testing)
+
+<details>
+<summary>Main Screen</summary>
+
+* [Field and Coordinates ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Field-and-Coordinates) 
+* [Game Action ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Game-Action)
+* [Helpers](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Helpers) 
+* [On Startup](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/On-Startup)
+* [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
+* [Player Bar](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Player-Bar)
+</details>
+
+
+
+</details>
+
+
+<details>
+<summary>dta_results </summary>
+
+* [business research](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/dta_results/business-research) 
+* [business_model_canvas](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/dta_results/business_model_canvas)
+
+</details>
+
+
+
+
+<details>
+<summary>organization</summary>
+
+* [05.05. Ideation](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/05.05.-Ideation) 
+* [06.02 Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/06.02-Scrum-Meeting)
+* [09.06 Sprint Review + Meeting Johannes](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/09.06-Sprint-Review---Meeting-Johannes) 
+* [11.05 Frontend Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/11.05-Frontend-Meeting)
+* [12.05. Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/12.05.-Scrum-Meeting) 
+* [16.06. Scrum Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/16.06.-Scrum-Meeting)
+* [17.05 Meeting Ef Score](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/17.05-Meeting-Ef-Score) 
+* [17.05. UI Startschuss Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/17.05.-UI-Startschuss-Meeting)
+* [19.05 Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/19.05-Scrum-Meeting) 
+* [25.05. Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/25.05.-Scrum-Meeting) 
+</details>
