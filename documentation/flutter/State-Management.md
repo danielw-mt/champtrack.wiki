@@ -61,7 +61,7 @@ Listens to observable (obs) changes. Can initialize controller itself using init
 
 Does not listen to obs changes. Must be rebuilt manually by you, calling controller.update(). Similar to a setState() call. Can initialize controller itself using init: argument, if not done elsewhere. Optional.
 
-In our app the default way of handling state managment is to use GetBuilder. If you use more than one controller in your widget you can use the GetX approach
+In our app the default way of handling state managment is to use GetBuilder. If you use more than one controller in your widget you can use the GetX (for building a widget using builder) or OBX approach (for updating variables)
 
 
 ## GetBuilder (see documentation [here](https://github.com/jonataslaw/getx/blob/master/documentation/en_US/state_management.md#simple-state-manager))
