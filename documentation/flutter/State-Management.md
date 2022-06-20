@@ -4,8 +4,9 @@
 We are using the state management package [Get](https://pub.dev/packages/get). Next to functionalities such as route and dependency management, it brings two different state managers: a simple state manager (`GetBuilder`) and a reactive state manager (`GetX/Obx`). We decided to use `GetBuilder` throughout our project, since it's extremely lightweight and simple as well as beginner-friendly. 
 
 ## Different types of state management in GetX
+<details>
+<summary>Obx vs. GetBuilder vs. GetX</summary>
 
-Obx vs. GetBuilder vs. GetX
 ```
 class Log2Page extends StatelessWidget {
   @override
@@ -46,16 +47,21 @@ class Log2Page extends StatelessWidget {
   }
 }
 ```
+</details>
 
-Obx
+**Obx**
 
 Listens to observable (obs) changes. Controller needs to already be declared/initialized elsewhere to use.
-GetX
+
+**GetX**
 
 Listens to observable (obs) changes. Can initialize controller itself using init: constructor argument, if not done elsewhere. Optional argument. Safe to use init: if Controller already instantiated. Will connect to existing instance.
-GetBuilder
+
+**GetBuilder**
 
 Does not listen to obs changes. Must be rebuilt manually by you, calling controller.update(). Similar to a setState() call. Can initialize controller itself using init: argument, if not done elsewhere. Optional.
+
+In our app the default way of handling state managment is to use GetBuilder. If you use more than one controller in your widget you can use the GetX approach
 
 
 ## GetBuilder (see documentation [here](https://github.com/jonataslaw/getx/blob/master/documentation/en_US/state_management.md#simple-state-manager))
