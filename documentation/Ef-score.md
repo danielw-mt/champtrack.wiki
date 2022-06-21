@@ -127,6 +127,16 @@ das Team von CHAMPTRACK
 | Name des Verbands | Email Adresse | Website |
 |---|---|---|
 |Deutscher Handballbund| maria.buenis@dhb.de |https://www.dhb.de/de/trainer/ansprechpartner/|
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
 
 ### Übersicht weiterer Kontakte
 Kontakte mit hinterlegter Mailadresse werden via madlabhandball@gmail.com kontaktiert. Kontakte via Telefon (WhatsApp, Signal, etc.) werden selbständig von der Person, die den Kontakt eingetragen hat kontaktiert.
