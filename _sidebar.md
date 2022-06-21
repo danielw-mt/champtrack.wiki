@@ -33,6 +33,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
 <summary>Figma Screens </summary>
 
+* [Overview](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens)
 * [Game Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Game-Screen)
 * [Home Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Home-Screen)
 * [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Settings-Screen)
