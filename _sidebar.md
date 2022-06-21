@@ -3,10 +3,17 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 
 
 * [Home](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/home)
-* [Ef Score](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Ef-score)
 * [literature_research ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/literature_research)
-* [parameters](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/parameters)
 * [software](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/software)
+
+<details>
+<summary>Ef Score</summary>
+
+* [Ef Score Formula](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Ef-score)
+* [parameters](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/parameters)
+* Umfrage
+
+</details>
 
 <details>
 <summary>Firebase</summary>
@@ -20,7 +27,8 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <summary>UI</summary>
 
 * [Design Choices](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Design-Choices)
-
+* [Tool](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Tool)
+* [Colors](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/colors)
 
 <details>
 <summary>Figma Screens </summary>
@@ -28,11 +36,8 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Game Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Game-Screen)
 * [Home Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Home-Screen)
 * [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Settings-Screen)
+
 </details>
-
-* [Tool](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Tool)
-* [Colors](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/colors)
-
 </details>
 
 
