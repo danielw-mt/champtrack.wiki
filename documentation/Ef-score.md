@@ -45,6 +45,10 @@ Ef-Score
 ## Umfrage
 Issue #29
 
+Bearbeiten  
+https://docs.google.com/forms/d/11MpLKEXFJKQQ5PdUhYCmzWmh3Qj8LDfz1N0wtKaR_cU/edit
+
+Ausfüllen  
 https://forms.gle/v9zfUauFnmJgidEv5
 
 ## Email-Vorlagen
