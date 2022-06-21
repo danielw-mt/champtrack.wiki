@@ -1,5 +1,3 @@
-# State Management
-
 ## General Information
 We are using the state management package [Get](https://pub.dev/packages/get). Next to functionalities such as route and dependency management, it brings two different state managers: a simple state manager (`GetBuilder`) and a reactive state manager (`GetX/Obx`). We decided to use `GetBuilder` throughout our project, since it's extremely lightweight and simple as well as beginner-friendly. 
 
