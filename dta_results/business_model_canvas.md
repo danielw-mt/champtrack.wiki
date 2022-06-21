@@ -1,4 +1,5 @@
 # Business model Canvas
+![DTA_SBI_BusinessModelWSBusinessModelTemplate](uploads/83937791aee77e538360055a9c3814dc/DTA_SBI_BusinessModelWSBusinessModelTemplate.png)
 [DTA_SBI_BusinessModelWSBusinessModelTemplate.pdf](uploads/30adbdf98097856b8be2bad11d97000a/DTA_SBI_BusinessModelWSBusinessModelTemplate.pdf)!
 
 # Value Proposition
