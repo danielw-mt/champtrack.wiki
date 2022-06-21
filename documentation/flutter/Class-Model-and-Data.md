@@ -19,3 +19,6 @@ After the startup and during the entire lifecycle of the app teams and players a
 - This class is used to track the realtime _Ef-Score_ of a player during a game.
 - It class includes the function `addAction`, that needs to be called every time a new action is added to a `Player` object. It automatically updates the `score` property to the current _Ef-Score_ based on all actions the player has performed during the current game
 - Analogously, the `revertAction` function needs to be called every time an action is removed (in case of accidentally wrong user input) and automatically updates the _Ef-Score_ accordingly
+### Ef-Score update after `GameAction` was entered
+- For this purpose, the setter method `updatePlayerEfScore()` in `controllers/tempController.dart` should be used
+- it automatically updates the correct instance of a player based on its ID and updates the Ef-Score displaying widgets
