@@ -7,6 +7,8 @@ Action dialog using [Rflutter alert](https://pub.dev/packages/rflutter_alert). T
 **Defense actions**
 ![grafik](uploads/76bb1a78fd99364534e18e22fae93aa1/grafik.png)
 
+**Goalkeeper Actions** (Issue #218)
+![Bildschirmfoto_von_2022-06-21_16-05-21](uploads/e081fc08e3dc4618ded3c24e9c7dc8c3/Bildschirmfoto_von_2022-06-21_16-05-21.png)
 
 # Player Selection Menu
 A dialog just like the action tracker that pops up after an action is selected. You can select all players that are currently on the field to assign them an action. 
