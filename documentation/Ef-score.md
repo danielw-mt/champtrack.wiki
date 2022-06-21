@@ -133,22 +133,22 @@ das Team von CHAMPTRACK
 |Handball-Verband Brandenburg|info@hvbrandenburg.de|https://hvbrandenburg.de/|
 |Bremer Handballverband|info@bremer-handballverband.de|https://www.bremer-handballverband.de/|
 |Hamburger Handball-Verband|info@hamburgerhv.de|https://www.hamburgerhv.de/|
-|Hessischer Handball-Verband|||
-|Handball-Verband Meck.-Vorpommern|||
-|Handball-Verband Mittelrhein|||
-|Handball-Verband Niederrhein|||
-|Handball-Verband Niedersachsen|||
-|Pfälzer Handball-Verband|||
-|Handball-Verband Rheinhessen|||
-|Handball-Verband Rheinland|||
-|Handball-Verband Saar|||
-|Handball-Verband Sachsen|||
-|Handball-Verband Sachsen-Anhalt|||
-|Handballverband Schleswig-Holstein|||
-|Südbadischer Handball-Verband|||
-|Thüringer Handball-Verband|||
-|Handball-Verband Westfalen|||
-|Handball-Verband Württemberg|||
+|Hessischer Handball-Verband|verwaltung@hessen-handball.de|https://www.hessen-handball.de/|
+|Handball-Verband Meck.-Vorpommern|info@hvmv.de|https://hvmv.de/|
+|Handball-Verband Mittelrhein|l.rohmer@handball-mittelrhein.de|https://www.handball-mittelrhein.de/|
+|Handball-Verband Niederrhein|HV.Niederrhein@t-online.de|https://www.hv-niederrhein.de/|
+|Handball-Verband Niedersachsen|info@hvn-online.com|https://www.hvn-online.com/|
+|Pfälzer Handball-Verband|geschaeftsstelle@pfhv.de|https://online.pfhv.de/|
+|Handball-Verband Rheinhessen|gs@hv-rheinhessen.de|https://www.hv-rheinhessen.de/|
+|Handball-Verband Rheinland|gs@hvrheinland.de|https://www.hvrheinland.de/|
+|Handball-Verband Saar|geschaeftsstelle@hvsaar.de|https://www.hvsaar.de/|
+|Handball-Verband Sachsen|info@hvs-handball.de|https://hvs-handball.de/|
+|Handball-Verband Sachsen-Anhalt|hvsa@hvsa.de|https://www.hvsa.de/|
+|Handballverband Schleswig-Holstein|geschaeftsstelle@hvsh.de|https://www.hvsh.de/start/|
+|Südbadischer Handball-Verband|info@hv-suedb.de|https://www.hv-suedb.de/home/|
+|Thüringer Handball-Verband|info@thv-handball.de|https://www.thv-handball.de/|
+|Handball-Verband Westfalen| geschaeftsstelle@handballwestfalen.de |https://www.handballwestfalen.de/aktuelles/|
+|Handball-Verband Württemberg|info@hvw-online.org|https://www.hvw-online.org/home/|
 
 ### Übersicht weiterer Kontakte
 Kontakte mit hinterlegter Mailadresse werden via madlabhandball@gmail.com kontaktiert. Kontakte via Telefon (WhatsApp, Signal, etc.) werden selbständig von der Person, die den Kontakt eingetragen hat kontaktiert.
