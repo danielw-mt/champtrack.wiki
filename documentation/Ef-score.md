@@ -127,12 +127,12 @@ das Team von CHAMPTRACK
 | Name des Verbands | Email Adresse | Website |
 |---|---|---|
 |Deutscher Handballbund| maria.buenis@dhb.de |https://www.dhb.de/de/trainer/ansprechpartner/|
-|Badischer Handball-Verband|||
-|Bayerischer Handball-Verband|||
-|Handball-Verband Berlin|||
-|Handball-Verband Brandenburg|||
-|Bremer Handballverband|||
-|Hamburger Handball-Verband|||
+|Badischer Handball-Verband|geschaeftsstelle@badischer-hv.de|https://www.badischer-hv.de/bhv/|
+|Bayerischer Handball-Verband|info@bhv-online.de|https://www.bhv-online.de/|
+|Handball-Verband Berlin|info@hvberlin.de|https://www.hvberlin.de/|
+|Handball-Verband Brandenburg|info@hvbrandenburg.de|https://hvbrandenburg.de/|
+|Bremer Handballverband|info@bremer-handballverband.de|https://www.bremer-handballverband.de/|
+|Hamburger Handball-Verband|info@hamburgerhv.de|https://www.hamburgerhv.de/|
 |Hessischer Handball-Verband|||
 |Handball-Verband Meck.-Vorpommern|||
 |Handball-Verband Mittelrhein|||
@@ -142,17 +142,13 @@ das Team von CHAMPTRACK
 |Handball-Verband Rheinhessen|||
 |Handball-Verband Rheinland|||
 |Handball-Verband Saar|||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
-||||
+|Handball-Verband Sachsen|||
+|Handball-Verband Sachsen-Anhalt|||
+|Handballverband Schleswig-Holstein|||
+|Südbadischer Handball-Verband|||
+|Thüringer Handball-Verband|||
+|Handball-Verband Westfalen|||
+|Handball-Verband Württemberg|||
 
 ### Übersicht weiterer Kontakte
 Kontakte mit hinterlegter Mailadresse werden via madlabhandball@gmail.com kontaktiert. Kontakte via Telefon (WhatsApp, Signal, etc.) werden selbständig von der Person, die den Kontakt eingetragen hat kontaktiert.
