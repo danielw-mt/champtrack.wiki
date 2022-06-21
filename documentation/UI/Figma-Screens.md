@@ -1,0 +1,5 @@
+## Screen Overview
+|Name|Design|Design - Components|Design - Overlays|Implementation|Implementation - Technical Details|
+|---|---|---|---|---|---|
+|Main Screen|<p float="left"> <img src="uploads/4a79e0e8ae2be07d2d35f03ea28f3d21/image.png" width="100" /> <img src="uploads/7ad4783e727533611f290352759674f1/image.png" width="100" /></p>|<details><summary>Game Screen Components</summary><br><ul><li>playing field</li><li>clock</li><li>reset clock button</li><li>critical phase button</li><li>player overview</li><li>action feed</li><li>menu button</li><li>add player button</li></ul></details>|<details><summary>Game Screen Overlays</summary><br><ul><li>action pop-up offence</li><li>action pop-up defence</li><li>action pop-up goalie</li><li>player and assist pop-up</li><li>add player pop-up</li><li>switch player pop-up</li><li>menu fold-out</li></ul></details>|[mainScreen.dart](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/blob/master/Code/flutter/handball_performance_tracker/lib/screens/mainScreen.dart)||
+
