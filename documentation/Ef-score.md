@@ -127,6 +127,22 @@ das Team von CHAMPTRACK
 | Name des Verbands | Email Adresse | Website |
 |---|---|---|
 |Deutscher Handballbund| maria.buenis@dhb.de |https://www.dhb.de/de/trainer/ansprechpartner/|
+|Badischer Handball-Verband|||
+|Bayerischer Handball-Verband|||
+|Handball-Verband Berlin|||
+|Handball-Verband Brandenburg|||
+|Bremer Handballverband|||
+|Hamburger Handball-Verband|||
+|Hessischer Handball-Verband|||
+|Handball-Verband Meck.-Vorpommern|||
+|Handball-Verband Mittelrhein|||
+|Handball-Verband Niederrhein|||
+|Handball-Verband Niedersachsen|||
+|Pfälzer Handball-Verband|||
+|Handball-Verband Rheinhessen|||
+|Handball-Verband Rheinland|||
+|Handball-Verband Saar|||
+||||
 ||||
 ||||
 ||||
