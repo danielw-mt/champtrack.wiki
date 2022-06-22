@@ -117,3 +117,9 @@ Kontakte mit hinterlegter Mailadresse werden via madlabhandball@gmail.com kontak
 | Name | Verein und/oder Spielniveau | Kontakt | eingetragen von |
 |---|---|---|---|
 |Marco Jonas|SG Erlangen Baiersdorf / Damen Amateur|WhatsApp|Clara|
+||Post SV Nürnberg|https://hbc-nuernberg.de/contact-us/||
+||TSV 1846 Nürnberg|http://www.tsv1846-handball.de/kontakt/||
+|||||
+|||||
+|||||
+
