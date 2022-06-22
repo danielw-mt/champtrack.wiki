@@ -37,7 +37,7 @@
                 "team": (reference) collection/teams/doc/{teamId},
 		"games": (array) [ (reference) collection/games/{gameId}, ...]
 		"positions": (array) [ (string) position_a, ...],
-                "number": (string) i.e. "11"
+                "number": (number) i.e. 11
 	}
 	...
 }
