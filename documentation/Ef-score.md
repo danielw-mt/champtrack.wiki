@@ -114,6 +114,8 @@ das Team von CHAMPTRACK
 ### Übersicht weiterer Kontakte
 Kontakte mit hinterlegter Mailadresse werden via madlabhandball@gmail.com kontaktiert. Kontakte via Telefon (WhatsApp, Signal, etc.) werden selbständig von der Person, die den Kontakt eingetragen hat kontaktiert.
 
+https://www.dhb.de/de/services/mitspielen/es-lebe-der-sport/vereinsfinder/
+
 | Name | Verein und/oder Spielniveau | Kontakt | eingetragen von |
 |---|---|---|---|
 |Marco Jonas|SG Erlangen Baiersdorf / Damen Amateur|WhatsApp|Clara|
