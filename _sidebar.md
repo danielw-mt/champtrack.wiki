@@ -9,7 +9,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
 <summary>Ef Score</summary>
 
-* [Ef Score Formula](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Ef-score)
+* [Ef Score Formula](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Ef-Score-Formula)
 * [parameters](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/parameters)
 * [Umfrage](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Ef-score#umfrage)
 
