@@ -1,7 +1,7 @@
 | Name | Screen |
 | ------ | ------ |
-| Angriff | ![image](uploads/2bbe3090a428839d008b3b9cabac9189/image.png) |
-| Abwehr | ![image](uploads/ba03d15a37284220b3ec7dca933e4ac4/image.png) |
+| Angriff | ![image](uploads/2031e0ad0f292612880c7a4d97a026a0/image.png) |
+| Abwehr | ![image](uploads/af76b73f6a1794636c7942d94c5375ef/image.png) |
 | Aktionen - Auswahl | ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png) ![torwart_auswahl](uploads/ca60aaf0b81e42ce57adb64705f960e9/torwart_auswahl.png)|
 | Aktionen - Torwart | ![image](uploads/e12dc2349cf92e549f7acddd5da18020/image.png) | 
 | Spielerauswahl - Scorer | ![image](uploads/56c371faca1206c972dfc4f1dfd202c7/image.png) | 
