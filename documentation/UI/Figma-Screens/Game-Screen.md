@@ -1,3 +1,9 @@
+| Name | Screen |
+| ------ | ------ |
+| Angriff | ![image](uploads/c869561907645d269bb02e7decb6c01a/image.png) |
+| Abwehr | ![image](uploads/c1ee0de5e020b9cb4d5ce8447b734455/image.png) |
+
+
 ### Angriff
 ![image](uploads/c869561907645d269bb02e7decb6c01a/image.png)
 
