@@ -12,4 +12,4 @@
 | Aktion Feed | ![image](uploads/e13d22330d1210b401c9124f92bef8f0/image.png) ![feed_position](uploads/debbbd4b698a2e4390e93fc075b5f7ff/feed_position.png) |
 | Time | ![image](uploads/1ff322d011d7c1cb4578db6a9b5cb8ef/image.png) |
 | Time - kritische Phase | ![image](uploads/3461e5201726034d9cf2a4a323410ea3/image.png) ![image](uploads/c244979d7492acddf99e070f959b0583/image.png) |
-| 2 min Strafe - Spieler ausgegraut | ![image](uploads/028db015982fa982f0b340c42150879b/image.png) |
+| 2 min Strafe - Spieler ausgegraut | ![image](uploads/e68a38d6faa8bb48c603850632386b72/image.png) |
