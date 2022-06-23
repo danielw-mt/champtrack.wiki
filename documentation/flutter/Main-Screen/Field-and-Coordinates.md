@@ -114,3 +114,6 @@ As for a static *PageController* (as well as when it is saved in a getx controll
 - [main_screen_field_helper.dart] The lines indicating the sectors are removed in *FieldPainter*. As the painting is independent of the recognition of the sectors, the functionality to get the sector a click was in is still working.
 
 
+# Change field colors on switch (Issue #246)
+To change the colors depending on if we are on attack or defense side, GetBuilder is used. GetBuilder is building the *CustomPaint* Widget, which paints the Field with *FieldPainter*. *FieldPainter* now takes as arguments colors for 9m, 6m circle and background. Depending on values in *TempController* it is decided on if we are on defense or attack side and the colors are assigned.   
+For the background color, a new geometry is added to *FieldPainter*: The rectangle for the background. This way, the colors can all be assigned by giving them *FieldPainer* as parameter.
