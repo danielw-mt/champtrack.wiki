@@ -13,9 +13,11 @@ Pricing: low (only one team), medium, hight + Einführungskosten
 - Medium 110€ / Month: 5 teams, live tracking, unlimited post-game stats, team-management
 - Premium 430€ / Month: Unlimited teams, live tracking, post-game stats, win-score and tactical suggestions, postgame follow up, smartphone app for realtime, technical support and live consultations, prioritized feature requests
 
+
+
 International rollout important for scaling the business.
 
-TODO: investigate if having multiple trainers / accounts for the club is a valuable feature
+TODO: investigate if having multiple trainers / accounts for the club is a valuable feature. Think about season stop
 
 
 Handball Bundesliga Verbände verdienen 500k - 10000k € im Jahr (Bundesanzeiger)
