@@ -2,6 +2,8 @@
 | ------ | ------ |
 | Angriff | ![image](uploads/c869561907645d269bb02e7decb6c01a/image.png) |
 | Abwehr | ![image](uploads/c1ee0de5e020b9cb4d5ce8447b734455/image.png) |
+| Aktionen - Auswahl | ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png) |
+| Aktionen - Torwart | ![torwart_auswahl](uploads/ca60aaf0b81e42ce57adb64705f960e9/torwart_auswahl.png) |
 
 
 ### Angriff
