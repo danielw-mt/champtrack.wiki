@@ -6,7 +6,7 @@
 | Aktionen - Torwart | ![image](uploads/e12dc2349cf92e549f7acddd5da18020/image.png) | 
 | Spielerauswahl - Scorer | ![image](uploads/56c371faca1206c972dfc4f1dfd202c7/image.png) | 
 | Spielerauswahl - Assist | ![image](uploads/f9f3caa0a1d7e8b20e3cc7ac8f4c28bc/image.png) |
-| Spielerwechsel | ![image](uploads/b32e99dfad6c5002c5e80bcf1fde7e5b/image.png)(uploads/114bc517692393b639fb42fe599a2373/image.png) |
+| Spielerwechsel | ![image](uploads/b32e99dfad6c5002c5e80bcf1fde7e5b/image.png)[image] (uploads/114bc517692393b639fb42fe599a2373/image.png) |
 | Spieler Nachnominieren | ![image](uploads/609d1f3b0e5e96bdf51d9fe224d65619/image.png) |
 | Kritische Phase | ![image](uploads/16b5e37d7b5728b2cda860bad2904437/image.png) |
 | Aktion Feed | ![image](uploads/e13d22330d1210b401c9124f92bef8f0/image.png) ![feed_position](uploads/debbbd4b698a2e4390e93fc075b5f7ff/feed_position.png) |
