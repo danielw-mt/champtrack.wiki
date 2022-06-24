@@ -72,7 +72,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <summary>Settings</summary>
 
 
-* [Player Edit Menu] (https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen/Player-Edit-Menu)
+* [Player Edit Menu](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen/Player-Edit-Menu)
 
 * [Playerlist](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen/Player-List)
 </details>
