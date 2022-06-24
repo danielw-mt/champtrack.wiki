@@ -34,7 +34,7 @@
                 "lastName": (string) i.e. "Buck",
                 "nickName": (string) i.e. "Toby",
 		"club": (reference) collection/teams/doc/{clubId},
-                "team": (reference) collection/teams/doc/{teamId},
+                "teams": (array) [(string) i.e. "teams/{teamId}"],
 		"games": (array) [ (reference) collection/games/{gameId}, ...]
 		"positions": (array) [ (string) position_a, ...],
                 "number": (number) i.e. 11
