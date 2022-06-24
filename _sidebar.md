@@ -54,6 +54,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Starting a new Game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
 * [State Management](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/State-Management) 
 * [Testing](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Testing)
+* [Starting a new game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
 
 <details>
 <summary>Main Screen</summary>
@@ -64,9 +65,14 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [On Startup](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/On-Startup)
 * [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
 * [Player Bar](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Player-Bar)
-</details>
 * [7 Meter](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/7-meter-functionality)
+</details>
 
+<details>
+<summary>Settings</summary>
+* [Player Edit Menu] (https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen/Player-Edit-Menu)
+* [Playerlist](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen/Player-List)
+</details>
 
 
 </details>
