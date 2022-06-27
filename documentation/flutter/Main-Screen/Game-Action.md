@@ -10,6 +10,18 @@ Action dialog using [Rflutter alert](https://pub.dev/packages/rflutter_alert). T
 **Goalkeeper Actions** (Issue #218)    
 ![Bildschirmfoto_von_2022-06-26_16-45-50](uploads/11e48bc8c616179aedccde4bc563de5a/Bildschirmfoto_von_2022-06-26_16-45-50.png)
 
+- **action_menu.dart**
+   - Function *determineActionType*: returns a String with the action type, which will be also saved in the db together with the action. Possibilities are: 
+         - *otherGoalKeeper*: If the click was inside the goal of the others, nothing will happen and no action menu opens.
+         - *goalKeeper*: Goalkeeper Menu opens.
+         - *attack*: Attack menu opens which is swipeable to defense menu.
+         - *defense*: Defense menu opens which is swipeable to attack menu.
+
+- **Goalkeeper Menu**. 
+    - On goals of the others and parades, the field side switches automatically, See [Automatic Switch to other field side](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Field-and-Coordinates)
+    - No player menu will open, it is searched automatically for the player with position "TW". This player will be assigned to the action.
+
+
 # Player Selection Menu
 A dialog just like the action tracker that pops up after an action is selected. You can select all players that are currently on the field to assign them an action. 
 
