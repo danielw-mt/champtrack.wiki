@@ -5,6 +5,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Home](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/home)
 * [literature_research ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/literature_research)
 * [software](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/software)
+* [Vorläufige Umfrage Auswertung](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Vorl%C3%A4ufige-Umfrage-Auswertung)
 
 <details>
 <summary>Ef Score</summary>
@@ -37,6 +38,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Game Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Game-Screen)
 * [Home Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Home-Screen)
 * [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Settings-Screen)
+* [Statistic Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/UI/Figma-Screens/Statistic-Screen)
 
 </details>
 </details>
@@ -95,15 +97,15 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
 <summary>organization</summary>
 
-* [23.06-Scrum-Meeting & Retrospective](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/23.06-Scrum-Meeting-&-Retrospective) 
 * [05.05. Ideation](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/05.05.-Ideation) 
 * [06.02 Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/06.02-Scrum-Meeting)
 * [09.06 Sprint Review + Meeting Johannes](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/09.06-Sprint-Review---Meeting-Johannes) 
 * [11.05 Frontend Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/11.05-Frontend-Meeting)
 * [12.05. Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/12.05.-Scrum-Meeting) 
-* [16.06. Scrum Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/16.06.-Scrum-Meeting)
 * [17.05 Meeting Ef Score](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/17.05-Meeting-Ef-Score) 
 * [17.05. UI Startschuss Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/17.05.-UI-Startschuss-Meeting)
 * [19.05 Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/19.05-Scrum-Meeting) 
 * [25.05. Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/25.05.-Scrum-Meeting) 
+* [16.06. Scrum Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/16.06.-Scrum-Meeting)
+* [23.06-Scrum-Meeting & Retrospective](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/23.06-Scrum-Meeting-&-Retrospective) 
 </details>
