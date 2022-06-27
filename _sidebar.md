@@ -60,7 +60,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [String Management](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/String-Management)
 
 <details>
-<summary>Main Screen</summary>
+    <summary>Main Screen</summary>
 
 * [Field and Coordinates ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Field-and-Coordinates) 
 * [Game Action ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Game-Action)
