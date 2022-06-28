@@ -5,7 +5,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Home](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/home)
 * [literature_research ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/literature_research)
 * [software](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/software)
-* [Vorläufige Umfrage Auswertung](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Vorl%C3%A4ufige-Umfrage-Auswertung)
+
 
 <details>
 <summary>Ef Score</summary>
