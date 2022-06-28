@@ -115,7 +115,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
 <summary>Umfrage</summary>
 
-* [Erste Auswertung](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Vorl%C3%A4ufige-Umfrage-Auswertung)
+* [Vorläufige Umfrage Auswertung](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Vorl%C3%A4ufige-Umfrage-Auswertung)
 
 </details>
 
