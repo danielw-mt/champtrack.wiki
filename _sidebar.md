@@ -109,3 +109,14 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [16.06. Scrum Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/16.06.-Scrum-Meeting)
 * [23.06-Scrum-Meeting & Retrospective](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/23.06-Scrum-Meeting-&-Retrospective) 
 </details>
+
+
+
+<details>
+<summary>Umfrage</summary>
+
+* [Erste Auswertung](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Vorl%C3%A4ufige-Umfrage-Auswertung)
+
+</details>
+
+
