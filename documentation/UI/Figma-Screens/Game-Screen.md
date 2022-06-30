@@ -13,3 +13,4 @@
 | Time | ![image](uploads/1ff322d011d7c1cb4578db6a9b5cb8ef/image.png) |
 | Time - kritische Phase | ![image](uploads/3461e5201726034d9cf2a4a323410ea3/image.png) ![image](uploads/c244979d7492acddf99e070f959b0583/image.png) |
 | 2 min Strafe - Spieler ausgegraut | ![image](uploads/e68a38d6faa8bb48c603850632386b72/image.png) |
+| Spielstand bearbeiten | ![image](uploads/1d041501ece267da063a50c28fcd64c7/image.png) |
