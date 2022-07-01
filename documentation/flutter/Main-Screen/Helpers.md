@@ -3,3 +3,4 @@
 According to our UI draft the app bar was removed from all scaffold screens and replaced by a menu button in the top left. Therefore, the *appBar* parameter in the Scaffolds was replaced by a *drawer* and *key* parameter. The *drawer* parameter is given our NavDrawer() menu and for the key a *GlobalKey* is added. With this configuration, by pressing the menu button, the given drawer is opened.
 
 # Adapt Side Menu (Issue #160)
+![Bildschirmfoto_von_2022-07-01_16-19-19](uploads/8ad4623315a7d8c988b9855c0107a3f0/Bildschirmfoto_von_2022-07-01_16-19-19.png)                                                         ![Bildschirmfoto_von_2022-07-01_16-19-33](uploads/808b362dd6b29aa35f3cef9b6d1845a2/Bildschirmfoto_von_2022-07-01_16-19-33.png)![Bildschirmfoto_von_2022-07-01_16-19-50](uploads/cf57e47d29583478dea3b27bb5f27f3a/Bildschirmfoto_von_2022-07-01_16-19-50.png)
