@@ -1,7 +1,7 @@
 | Name | Screen |
 | ------ | ------ |
-| Angriff |![image](uploads/8f855d61cd7952bb0ba8786198601d6e/image.png) |
-| Abwehr | ![image](uploads/fb82426204f6e9263e1703e6ecbac17a/image.png) |
+| Angriff |![image](uploads/fc359a33676219576889919a91db9453/image.png) |
+| Abwehr | ![image](uploads/92015c1949b7ce9e4aa2c8099ab34bdb/image.png) |
 | Aktionen - Auswahl | ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png) ![torwart_auswahl](uploads/ca60aaf0b81e42ce57adb64705f960e9/torwart_auswahl.png)|
 | Aktionen - Torwart | ![image](uploads/e12dc2349cf92e549f7acddd5da18020/image.png) | 
 | Spielerauswahl - Scorer | ![image](uploads/56c371faca1206c972dfc4f1dfd202c7/image.png) | 
@@ -14,3 +14,4 @@
 | Time - kritische Phase | ![image](uploads/3461e5201726034d9cf2a4a323410ea3/image.png) ![image](uploads/c244979d7492acddf99e070f959b0583/image.png) |
 | 2 min Strafe - Spieler ausgegraut | ![image](uploads/e68a38d6faa8bb48c603850632386b72/image.png) |
 | Spielstand bearbeiten | ![image](uploads/1d041501ece267da063a50c28fcd64c7/image.png) |
+| Zeit bearbeiten | ![image](uploads/775af957b7ca26ae40d9facec597ba88/image.png) |
