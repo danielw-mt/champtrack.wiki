@@ -58,13 +58,13 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Testing](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Testing)
 * [Starting a new game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
 * [String Management](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/String-Management)
+* [Helpers](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Helpers) 
 
 <details>
     <summary>Main Screen</summary>
 
 * [Field and Coordinates ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Field-and-Coordinates) 
 * [Game Action ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Game-Action)
-* [Helpers](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Helpers) 
 * [On Startup](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/On-Startup)
 * [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
 * [Player Bar](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Player-Bar)
