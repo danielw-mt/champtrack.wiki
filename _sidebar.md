@@ -21,6 +21,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 
 * [Getting Started](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Firebase/Getting-Started) 
 * [Schema](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/Firebase/Schema)
+* [Live and Dev Database](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Firebase/Live-and-Dev-Database)
 
 </details>
 
