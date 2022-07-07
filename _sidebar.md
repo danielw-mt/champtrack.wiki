@@ -70,6 +70,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
 * [Player Bar](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Player-Bar)
 * [7 Meter](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/7-meter-functionality)
+* [Score Keeping](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/score_keeping)
 </details>
 
 <details>
