@@ -9,6 +9,8 @@
 | cell | cell | 
 
 ## Feedback
+### Game Screen:
+- kritische Phase: oben in Leiste anzeigen, dass kritische Phase beginnt -> Abbrechen einfügen, um Modus zu beenden
 ### Statistik:
 - insgesamt: über übergeordneten Button Spiel vs. ganze Saison auswählen (Swipen entfernen!)
 - Mannschaft: 
