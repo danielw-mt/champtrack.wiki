@@ -22,6 +22,7 @@
 - Player vergleichen:
   - Kreisdiagramme entfernen -> stattdessen: Tabelle mit 2min ziehen, 2 min bekommen, TRF und Ballgewinn
   - einzelnes Spiel vergleichen: alle Kreuze anzeigen in grau -> einzelnen Spieler auswählen = Kreuze einfärben
+  - alle Spiele: Balken mit Würfen anzeigen -> positionsspezifisch + getroffen/verworfen
   - max. 3 Spieler vergleichen!
 - Torwart Statistik fehlt
 
