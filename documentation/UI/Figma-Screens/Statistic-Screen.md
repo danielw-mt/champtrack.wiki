@@ -2,6 +2,8 @@
 
 | Name | Screen |
 | ------ | ------ |
-| Player | ![image](uploads/6654b2bf77234d3c26c4e2a5aa5ce061/image.png) ![image](uploads/92370a0268a2d83c926823b3a6f074ce/image.png)|
+| Player - Spiel | ![image](uploads/b1b2d4683b550fd3f79bf30e0f269b30/image.png)|
+| Player - Saison | ![image](uploads/88f1ea2aa8f44d1ca84c95e4e43724bd/image.png)|
 | Player vergleichen | ![image](uploads/af24f7ebe9c73644fa5b86bca073e670/image.png) |
-| Mannschaft | ![image](uploads/bbbdfb0243053f3eb068501f0b518426/image.png) ![image](uploads/ea38125d2636899515fac8cd5cc12f8d/image.png)|
+| Mannschaft - Spiel | ![image](uploads/d6d18877f240a5b765552c88bbcb0597/image.png)|
+| Mannschaft - Saison | ![image](uploads/4d48c450aca60365331903db60b2d74b/image.png)|
