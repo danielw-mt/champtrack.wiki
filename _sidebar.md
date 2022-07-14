@@ -54,7 +54,6 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [First Steps](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/First-Steps)
 * [Helper Screen ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Helper-Screen)
 * [Settings Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Settings-Screen) 
-* [Starting a new Game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
 * [State Management](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/State-Management) 
 * [Testing](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Testing)
 * [Starting a new game](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Starting-a-new-Game)
