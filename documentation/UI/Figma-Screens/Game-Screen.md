@@ -9,6 +9,7 @@
 | Spielerwechsel | ![image](uploads/b32e99dfad6c5002c5e80bcf1fde7e5b/image.png) |
 | Spieler Nachnominieren | ![image](uploads/609d1f3b0e5e96bdf51d9fe224d65619/image.png) |
 | Kritische Phase | ![image](uploads/16b5e37d7b5728b2cda860bad2904437/image.png) |
+| Kritische Phase - Pop Up | ![image](uploads/6cc8f231a83f20b8c39b19a9c96d8922/image.png) |
 | Aktion Feed | ![image](uploads/e13d22330d1210b401c9124f92bef8f0/image.png) ![feed_position](uploads/debbbd4b698a2e4390e93fc075b5f7ff/feed_position.png) |
 | Time | ![image](uploads/1ff322d011d7c1cb4578db6a9b5cb8ef/image.png) |
 | Time - kritische Phase | ![image](uploads/3461e5201726034d9cf2a4a323410ea3/image.png) ![image](uploads/c244979d7492acddf99e070f959b0583/image.png) |
