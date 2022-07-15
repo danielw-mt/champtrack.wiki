@@ -1,0 +1,3 @@
+# Popup when clicking on Stopwatch (Issue #319)
+![Bildschirmfoto_von_2022-07-15_10-30-23](uploads/d8c98da1338ca58f9c4b7b9473204ea8/Bildschirmfoto_von_2022-07-15_10-30-23.png)    
+The Container which displays the time using a *StreamBuilder* was changed to a *TextButton*. On pressing it, the function *callStopWatch()* is called. A dialog opens which is similar to the dialog opening when clicking on the score. The difference is, that here the Stopwatch of the current game is accessed through the PermanentController and the functions of the *StopwatchTimer* widget are used (see [Flutter Doku](https://pub.dev/packages/stop_watch_timer)).
