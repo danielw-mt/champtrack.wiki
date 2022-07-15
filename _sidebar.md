@@ -71,6 +71,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [7 Meter](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/7-meter-functionality)
 * [Score Keeping](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/score_keeping)
 * [Buttons bottom left](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/bottom_left_buttons)
+* [Stop Watch](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Stopwatch)
 </details>
 
 <details>
