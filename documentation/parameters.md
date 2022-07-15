@@ -2,26 +2,33 @@
 
 Issue #24, Issue #93
 
-|Parameter |Angriff / Abwehr  | Gewichtung|Variablenname in  `constants/game_actions.dart`|
+|Parameter |Angriff / Abwehr/ Torwart  | Gewichtung| Variablenname in  `constants/game_actions.dart`|
 --- | --- | ---|---|
 |Tore Position|Angriff|5|`goalPos`|
 |Tore in 9m|Angriff|4|`goalUnderNine`|
 |Tore außerhalb 9m|Angriff|5|`goalOutsideNine`|
 |Tore in letzten 5 min|Angriff|9|`goalLastFive`|
-|Assists|Angriff|7|`assist`|
-|1 vs 1 mit 7m|Angriff|7|`oneVsOne`|
-|2 min ziehen|Angriff|9|`twoMin`|
+|Assists|Angriff|6|`assist`|
+|1 vs 1 mit 7m|Angriff|6|`oneVsOne`|
+|2 min ziehen|Angriff|8|`twoMin`|
 |Fehlwurf Position|Angriff|-6|`errThrowPos`|
 |Fehlwurf in 9m|Angriff|-8|`errThrowUnderNine`|
-|Fehlwurf außerhalb 9m|Angriff|-6|`errThrowOutsideNine`|
+|Fehlwurf außerhalb 9m|Angriff|-5|`errThrowOutsideNine`|
 |Fehlwurf in letzten 5 min |Angriff|-10|`errThrowLastFive`|
 |TRF (technischer Fehler)|Angriff / Abwehr|-8|`trf`|
 |Rote Karte|Abwehr(/Angriff)|-15|`redCard`|
 |Foul mit 7m Folge|Abwehr|-7|`foulWithSeven`|
 |Zeitstrafe|Abwehr|-8|`timePenalty`|
-|Block ohne Ballgewinn|Abwehr|3|`blockNoBall`|
-|Block mit Steal|Abwehr|8|`blockAndSteal`|
-|Steal|Abwehr|TBD|
+|Block ohne Ballgewinn|Abwehr|2|`blockNoBall`|
+|Block und/oder Steal|Abwehr|7|`blockAndSteal`|
+|Parade Außen|Torwart|2||
+|Parade Rückraum|Torwart|--||
+|Parade Sonstige|Torwart|2||
+|Gegentore|Torwart|--||
+|Assist|Torwart|1,5||
+|Tor|Torwart|1,5||
+|Fehlpass|Torwart|-2||
+|Fehlwurf|Torwart|-2||
 |*1vs1 verloren*|Abwehr|TBD|
 |*Abpraller verlieren*|Abwehr|TBD|
 
