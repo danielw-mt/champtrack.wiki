@@ -4,6 +4,7 @@
 | Abwehr | ![image](uploads/92015c1949b7ce9e4aa2c8099ab34bdb/image.png) |
 | Aktionen - Auswahl | ![image](uploads/d5f61f54da49d6d7d2c7c9fb8f01d89a/image.png) ![torwart_auswahl](uploads/ca60aaf0b81e42ce57adb64705f960e9/torwart_auswahl.png)|
 | Aktionen - Torwart | ![image](uploads/e12dc2349cf92e549f7acddd5da18020/image.png) | 
+| Torwart - Wurfposition Gegner | ![image](uploads/2193e3ced0d841a674f4fe5bab8b9369/image.png) |
 | Spielerauswahl - Scorer | ![image](uploads/56c371faca1206c972dfc4f1dfd202c7/image.png) | 
 | Spielerauswahl - Assist | ![image](uploads/f9f3caa0a1d7e8b20e3cc7ac8f4c28bc/image.png) |
 | Spielerwechsel | ![image](uploads/b32e99dfad6c5002c5e80bcf1fde7e5b/image.png) |
