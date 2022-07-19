@@ -13,6 +13,9 @@
 ### Mannschaften Spiele
 ![image](uploads/06e629010f9fe44d14db645b69c88537/image.png)
 
+### Mannschaften - Eisntellungen
+![image](uploads/ec4d08c62521bd05fb4fbc8f990c67c5/image.png)
+
 ### Add / Edit Player
 <p float="left">
   <img src="uploads/2da1a242548173871ae1b52d01290ea6/image.png" width="250" />
