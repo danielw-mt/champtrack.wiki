@@ -8,7 +8,7 @@
 ![image](uploads/2fa0f09facd3c60af8e051d4ad71aa66/image.png)
 
 ### Mannschaften - Player
-![image](uploads/3947cd87d1c72474d3f81e58212c6fdf/image.png)
+![image](uploads/233b7ccb2e1d23f39d66daa024075535/image.png)
 
 ### Mannschaften Spiele
 ![image](uploads/06e629010f9fe44d14db645b69c88537/image.png)
