@@ -125,4 +125,8 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 
 </details>
 
+<details>
+<summary>Future work</summary>
+* [Future work](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Future-features)
+</details>
 
