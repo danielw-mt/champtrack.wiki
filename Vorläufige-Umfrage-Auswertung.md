@@ -1,39 +1,41 @@
-## Stand 27. Juni um 9:45Uhr
-56 Antworten waren bis dahin eingegangen.
+## Stand 21. Juli um 9:00Uhr
+68 Antworten waren bis dahin eingegangen.
 
 
 ### Können Sie sich vorstellen solch eine App für Ihre Arbeit als Trainer zu nutzen?
-![grafik](uploads/47054807e730af645b61565678e5f93c/grafik.png)
+![image](uploads/604ae9f9e3dd69ffad6eb7ca27c00c6d/image.png)
 => Interesse ist da!  
+65 Ja  
+3 Nein  
 
 
 ### In welchem Rahmen würden Sie eine solche App benutzen?
-![grafik](uploads/24c19951ccb702b7bbb3e6245b5e5646/grafik.png)  
+![image](uploads/ed810428401886ca24ea944ead19de34/image.png)  
 *während des Trainings (beispielweise bei Trainigsspielen)  
 ** Verletzungsprofilaxe / Reha / individuale Zusammenstellung der Trainingseinheiten für Topspieler  
 
-=> Vielfältige Anwendungsmöglichkeiten, aber Fokus sollte auf Spielanalyse und Statistiken nach dem Spiel liegen  
+=> Vielfältige Anwendungsmöglichkeiten, aber Fokus sollte auf Spielanalyse und Statistiken nach dem Spiel liegen      
 
 
 ### Welche technischen Hilfsmittel haben Sie während Ihrer Arbeit als Trainer zur Verfügung?
-![grafik](uploads/53fecf455920e4adc762cad79ff448b3/grafik.png)  
-=> Mit Tablet erreichen wir über 80% der Trainer
+![image](uploads/e929adf56ffdddb211972325b612b82f/image.png) 
+=> Mit Tablet erreichen wir über 75% der Trainer
 
 
 ### Bezogen auf verfügbare Tablets und Mobiltelefone: Welches Betriebssystem nutzen Sie?
-![grafik](uploads/5b51fd11cb7ad0205149f56050aebc48/grafik.png)  
+![image](uploads/70e3e6db9512d0e1d15d36f36ddb4aea/image.png) 
 => Brauchen Cross-Platform
 
 
 ### Haben Sie während der Spiele einen WLAN-Zugang?
-![grafik](uploads/b5078af9d67101a93b60087b7c0d89e4/grafik.png)
+![image](uploads/810713a51f503171b6657bf7de0af135/image.png)
 1 = nie
 5 = immer  
 => App sollte für breite Anwendung auch ohne Internetverbindung funktionieren
 
 
 ### Haben Sie während der Spiele Unterstützung zur Benutzung der App?
-![grafik](uploads/b3e0d5d54a62e6f18e522ad59b041ab9/grafik.png)
+![image](uploads/bf9625488a7cb06065c4d591766baabe/image.png)
 1 = nie;
 5 = immer  
 => Wir können davon ausgehen, dass nicht der Trainer die App bedienen muss
@@ -48,15 +50,16 @@ Anmerkung: Mehrmals auch Statistiken zu Trainings(spielen) erwähnt
 
 | Kategorie                                               | # Nennungen |
 |---------------------------------------------------------|----|
-| Trainingsplanung / Taktikentwicklung (auch individuell) | 19 |
+| Trainingsplanung / Taktikentwicklung (auch individuell) | 22 |
 | Statistiken zum Spiel / Spielauswertung                 | 18 |
-| Team Management                                         | 8  |
-| Spieler Statistiken / Spieler Effizienz                 | 15 |
+| Team Management                                         | 10 |
+| Spieler Statistiken / Spieler Effizienz                 | 17 |
 | Videoanalyse                                            | 1  |
 | Taktikboard Bereitstellung                              | 2  |
-| Gegneranalyse                                           | 1  |
+| Gegneranalyse                                           | 2  |
 | Spielzeiten von Spieler tracken                         | 5  |
 | Videoanalyse                                            | 1  |
+| Doku der individuellen Leistung/Verbesserung der Spieler| 1  |#
 
 
 ### Welche Parameter/Aktionen sind für Sie wichtig zu tracken während eines Spiels?
@@ -65,28 +68,34 @@ Anmerkung: Mehrmals auch Statistiken zu Trainings(spielen) erwähnt
 
 | Parameter                               | # Nennungen |
 |-----------------------------------------|----|
-| Technische Fehler                       | 10 |
-| Würfe -> Tor/Fehlwurf & Position        | 13 |
-| Gehaltene Bälle / Torhüter Leistung     | 8  |
+| Technische Fehler                       | 12 |
+| Würfe -> Tor/Fehlwurf & Position        | 15 |
+| Gehaltene Bälle / Torhüter Leistung     | 9  |
 | Wurf Art (Angriff/Abwehr)               | 5  |
 | Konter Tore (Angriff/Abwehr)            | 4  |
-| Block                                   | 1  |
-| Zweikämpfe                              | 3  |
+| Block                                   | 2  |
+| Zweikämpfe                              | 5  |
 | Wurfecken / Wurfbilder (Angriff/Abwehr) | 8  |
-| Fouls                                   | 2  |
-| Assists                                 | 2  |
-| Spielzüge (kreuzen, etc.)               | 2  |
+| Fouls                                   | 3  |
+| Assists                                 | 3  |
+| Spielzüge (kreuzen, etc.)               | 3  |
 | Kommentarfunktion                       | 1  |
 | Eigene Aktionen eingeben können         | 2  |
 | Zeitstrafen                             | 2  |
 | Fitnesswerte                            | 2  |
 | Wurf Typ (Dreher, Aufsetzer, etc.)      | 2  |
 | Spielzeit                               | 6  |
-| Steals                                  | 5  |
+| Steals                                  | 6  |
+| Körpersprache der Spieler               | 1  |
+| Verletzungen                            | 1  |
+| Abwehrfehler mit Gegentor               | 1  |
+| Anzahl Pässe                            | 1  |
+| Spielfelbüberbrückende Pässe            | 1  |
+
 
 
 ### Wie wichtig wäre es Ihnen, eingegebene Aktionen nach dem Spiel bearbeiten zu können?
-![grafik](uploads/a271d7bd1d9c5971699b5807f16183e8/grafik.png)
+![image](uploads/416b912048feb5ea2ca32ca2083e5b25/image.png)
 1 = eher unwichtig;
 5 = sehr wichtig  
 => Editor gewünscht
@@ -98,7 +107,7 @@ Gleichen Antworten die bei der Frage „Welche Parameter/Aktionen sind wichtig z
 
 
 ### Wie wahrscheinlich ist es, dass Sie für das Produkt bezahlen beispielsweise in Form eines Abos? 
-![grafik](uploads/ca4822afd7549855fd3fe988d43fea97/grafik.png)
+![image](uploads/e4c2cf89a8e03c3fd83f65343ebc5126/image.png)
 1 = eher unwahrscheinlich;
 5 = sehr wahrscheinlich  
 => Trainer wären bereit dafür zu zahlen, wenn der Funktionsumfang ihren Ansprüchen entspricht
@@ -108,21 +117,21 @@ Wenn Spannweiten (z.B. 10-15€) angegeben wurden sind die hier beim oberen Limi
 
 | Betrag  | # Nennungen  |
 |------|----|
-| <5€  | 4  |
-| 5€   | 14 |
-| 10€  | 12 |
+| <5€  | 6  |
+| 5€   | 17 |
+| 10€  | 14 |
 | 15€  | 1  |
 | 20€  | 1  |
-| >20€ | 4  |
+| >20€ | 5  |
 
 30€ war das höchste Einzelgebot.  
 40€ wenn für Vereine berechnet.
 
 
 ### In welcher Altersgruppe trainieren Sie aktuell & Welches Spielniveau trainieren Sie aktuell?
-![grafik](uploads/8372271747fb2a9a959653d11f112960/grafik.png)
+![image](uploads/d56f31a5808440fc47a514c479bb9b28/image.png)
 
-![grafik](uploads/437090fc159f8979ec79e8d126582028/grafik.png)  
+![image](uploads/2863844ec1bc80ca423ee63b8e768946/image.png)
 => Jugend & Erwachsenen Teams auf Landesliga Ebene wären der Großteil der Zielgruppe
 
 ### Allgemeine Kommentare
@@ -172,6 +181,8 @@ Björn.handball@gmx.de
 chris-o@gmx.de  
 chris.tippmann@gmx.de  
 dixi22@gmx.de  
-
+Felijusk1@gmail.com  
+tkatzer1168@gmail.com  
+brodscher@gmx.de  
 
 
