@@ -48,6 +48,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
 <summary>Flutter</summary>
 
+* [Dashboard](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Dashboard)
 * [App Settings ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/App-Settings)
 * [Class Model and Data ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Class-Model-and-Data)
 * [Feed](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Feed)
