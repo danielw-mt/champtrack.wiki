@@ -65,15 +65,17 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <details>
     <summary>Main Screen</summary>
 
+* [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
 * [Field and Coordinates ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Field-and-Coordinates) 
 * [Game Action ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Game-Action)
+* [Player Menu](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/player_menu)
 * [On Startup](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/On-Startup)
-* [Overview ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Overview) 
 * [Player Bar](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Player-Bar)
 * [7 Meter](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/7-meter-functionality)
 * [Score Keeping](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/score_keeping)
 * [Buttons bottom left](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/bottom_left_buttons)
 * [Stop Watch](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Main-Screen/Stopwatch)
+
 </details>
 
 <details>
