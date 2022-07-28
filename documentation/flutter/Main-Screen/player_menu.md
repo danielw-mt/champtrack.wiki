@@ -27,5 +27,5 @@ Looks like this:
 # Make player menu switchable (Issue #294)
 *PageView* widget is used to make the player menu switchable, like it was already used for the action menu. On the first page, all player on field are shown and on the second all other player which are in the team. The buttons are smaller if there are more than 8 players not on field: 
 ![Bildschirmfoto_von_2022-07-21_10-10-10](uploads/7891d7c646018e7e4bd2cc802f24eed5/Bildschirmfoto_von_2022-07-21_10-10-10.png)     
-A new list *_playersToChange* was added to *TempController* which contains all player chosen for an action from players which are not on field. After the action is recorded, another player menu opens which asks to which player this one should be substituted. This can be closed, if a change is not wished.
+A new list *_playersToChange* was added to *TempController* which contains all player chosen for an action from players which are not on field. After the action is recorded, another player menu opens which asks to which player this one should be substituted. This can be closed, if a change is not wished.   
 ![Bildschirmfoto_von_2022-07-21_08-41-56](uploads/5c5c3118bbdf09dc1e2e618bd1197dc4/Bildschirmfoto_von_2022-07-21_08-41-56.png)
