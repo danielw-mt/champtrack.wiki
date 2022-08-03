@@ -1,6 +1,6 @@
 # Account info
 
-Google Account with Janina's phonenumber: [madlabhandball@gmail.com](mailto:madlabhandball@gmail.com)\
+The database Google Account with Annikas phonenumber: [madlabhandball@gmail.com](mailto:madlabhandball@gmail.com)\
 The Google Account is used for Firebase Database. We use Firestore service from Firebase as this shall provide also local storage. Find the project in the Firebase Dashboard: <https://console.firebase.google.com/u/1/>.
 
 # Set up
