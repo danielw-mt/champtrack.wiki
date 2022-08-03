@@ -1,7 +1,28 @@
-# Account info
+# General information
+We are using Firebase as backend provider and its database service _Firestore_ to store our data.
 
-The database Google Account with Annikas phonenumber: [madlabhandball@gmail.com](mailto:madlabhandball@gmail.com)\
-The Google Account is used for Firebase Database. We use Firestore service from Firebase as this shall provide also local storage. Find the project in the Firebase Dashboard: <https://console.firebase.google.com/u/1/>.
+## Preliminary research
+addressing issue #23
+- For building an app's backend, 3 main components need to be considered:
+  - **Middleware:** connection from front-end to back-end
+  - **Database:** indicates UI for data penetration and memory persistence
+  - **Server:** offers resource-sharing content, web services, databases, file storage (Cloud?)
+- as we only require a backend for storing our database in the cloud (and thus making it accessible simultaneously from several devices in the future), setting up our own infrastructure would be a complete overkill for the first prototype
+- therefore, we decided to rely on a third party provider for our backend and compared some popular ones to choose the most suitable one for our application:
+
+| | Firebase| Back4App | AWS (Amplify) |
+|------ | ------ | ------ | ------ |
+| Flutter + React | yes | yes | yes |
+| Cross-platform | yes | yes | yes |
+| Conditions | 1 GB, 20k writes/day, 50k reads/day |  25k Requests/month, 250 MB Data Storage, 1 GB Transfer, 1 GB Storage | after 1 year: 0,01 $/min per creation,   0,023$ per GB storage |
+| Database type | noSQL | noSQL | relational/ SQL | 
+
+All services have comparable features and fulfill our requirements. Firebase offers the most storage, database reads/writes on its free plan, amongst all compared providers. Additionally, it provides a seamless integration with our frontend framework _Flutter_, as both are products from Google, and was therefore picked as the provider to work with.
+
+## Account information
+
+The database is stored under a Google Account of our project using the mail address [madlabhandball@gmail.com](mailto:madlabhandball@gmail.com). It is linked with Annikas phone number (sometimes required for 2-Factor-Authentication, can be changed in the future) and the password is known to all team members.
+One can login to the firebase dashboard here: <https://console.firebase.google.com/>.
 
 # Set up
 
