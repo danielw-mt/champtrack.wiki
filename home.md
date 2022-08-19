@@ -46,6 +46,28 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 | 10 | 5 + 2.5 + 2.5 | Forschungspraktikum + Seminar + Seminar = Research Lab + Seminar + Seminar |
 | 11 | 7.5 + 2.5 | Seminar + Hochschulpraktikum = Seminar + Academic Lab |
 
+
+### Who worked on what
+* Daniel: 
+   - General oversight of app
+   - Connecting database and flutter
+   - designing state management, helping with data schema integration
+   - mostly work on logic of main screen features (feed, stopwatch, actionemenus), startGame screen and authentication screen
+   - business case
+* Anni:
+   - database schema, state management
+   - password reset function
+   - stability of app
+* Vincent:
+   - Ipad testing and quality
+   - String managment
+* Vicky:
+   - Figma Design
+* Clara:
+   - Figma Design
+   - Working with stakeholders
+
+
 ## Project content
 ### Presentations
 | Presentation | File |
