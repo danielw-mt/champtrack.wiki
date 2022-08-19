@@ -116,6 +116,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 * [25.05. Scrum Meeting ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/25.05.-Scrum-Meeting) 
 * [16.06. Scrum Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/16.06.-Scrum-Meeting)
 * [23.06-Scrum-Meeting & Retrospective](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/23.06-Scrum-Meeting-&-Retrospective) 
+* [Sprint 2 Meeting](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/organization/sprint_review_2)
 </details>
 
 
