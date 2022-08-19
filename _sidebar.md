@@ -49,7 +49,7 @@ This sidebar is customized. You can add new pages here by clicking 'Edit sidebar
 <summary>Flutter</summary>
 
 * [Dashboard](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Dashboard)
-* [Authentication Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Documentation/Settings/Start-Game-Screen)
+* [Start Game Screen](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/Documentation/Settings/Start-Game-Screen)
 * [App Settings ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/App-Settings)
 * [Class Model and Data ](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Class-Model-and-Data)
 * [Feed](https://mad-srv.informatik.uni-erlangen.de/InnoLab/ss22/handball/-/wikis/documentation/flutter/Feed)
