@@ -66,7 +66,8 @@ IMPORTANT: available ECTS-Splitting (*put the right code here):
 * Clara:
    - Figma Design
    - Working with stakeholders
-
+* Janina:
+   - Frontend implementation and feature logic
 
 ## Project content
 ### Presentations
